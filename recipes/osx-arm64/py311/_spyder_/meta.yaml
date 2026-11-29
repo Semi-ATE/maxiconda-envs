@@ -63,7 +63,7 @@ requirements:
     - brotli-bin =1.2.1 =he4a93e4_1
     - bzip2 =1.0.8 =h4e30115_10
     - ca-certificates =2026.11.20 =hbd8a1cb_0
-    - cairo =1.18.6 =h580cee5_0
+    - cairo =1.18.6 =hf699903_2
     - cattrs =26.2.1 =pyh5ded981_0
     - certifi =2026.11.20 =pyhd8ed1ab_0
     - cffi =2.1.1 =py311h2e98d63_4
@@ -96,7 +96,7 @@ requirements:
     - fontconfig =2.18.3 =h81aa574_1
     - fonts-conda-ecosystem =1 =0
     - fonts-conda-forge =1 =hc364b38_1
-    - fonttools =4.68.0 =py311h6b5b731_2
+    - fonttools =4.69.1 =py311h3f6aea8_0
     - freetype =2.14.3 =hce30654_2
     - fribidi =1.0.18 =hb001647_0
     - frozenlist =1.8.0 =py311hb67ba01_1
@@ -109,7 +109,7 @@ requirements:
     - graphite2 =1.3.15 =h784d473_1
     - gst-plugins-base =1.26.11 =hda1d4dc_0
     - gstreamer =1.26.11 =h087694b_0
-    - icu =78.3 =py310h579977c_2
+    - icu =79.1 =py311h7f96da7_0
     - idna =3.20 =pyh5ded981_0
     - imagesize =2.0.1 =pyhd8ed1ab_0
     - importlib-metadata =10.0.0 =pyh5ded981_0
@@ -142,8 +142,8 @@ requirements:
     - libbrotlienc =1.2.1 =h2ddc9cb_1
     - libcblas =3.11.0 =12_hb0561ab_openblas
     - libclang-cpp18.1 =18.1.8 =default_hf3020a7_18
-    - libclang-cpp23.1 =23.1.6 =default_h8bbc02d_0
-    - libclang13 =23.1.6 =default_h0ef62b6_0
+    - libclang-cpp23.1 =23.1.6 =default_h4132f09_1
+    - libclang13 =23.1.6 =default_hd4fdf73_1
     - libcxx =23.1.6 =hc645fd0_0
     - libdeflate =1.26 =h72bfca4_0
     - libedit =3.1.20260512 =pl5321h26f1114_0
@@ -155,15 +155,15 @@ requirements:
     - libgfortran =16.2.0 =h07b0088_7
     - libgfortran5 =16.2.0 =hdb7a957_7
     - libglib =2.90.0 =hccd281b_0
-    - libharfbuzz =15.0.0 =hcda0f7c_0
-    - libharfbuzz-devel =15.0.0 =hcda0f7c_0
+    - libharfbuzz =15.1.0 =h3aa0ed0_0
+    - libharfbuzz-devel =15.1.0 =h3aa0ed0_0
     - libiconv =1.18 =he4c29f2_3
     - libintl =0.25.1 =hae62183_2
     - libintl-devel =0.25.1 =hae62183_2
     - libjpeg-turbo =3.2.1 =hb001647_0
     - liblapack =3.11.0 =12_hd9741b5_openblas
-    - libllvm18 =18.1.8 =default_h8e162e0_12
-    - libllvm23 =23.1.6 =h759d1ac_0
+    - libllvm18 =18.1.8 =default_hc87a70f_13
+    - libllvm23 =23.1.6 =hf2e99a3_1
     - liblzma =5.8.3 =h8088a28_1
     - libntlm =1.8 =h602ebc4_3
     - libogg =1.3.5 =h48c0fde_1
@@ -172,19 +172,19 @@ requirements:
     - libpango =1.58.2 =hc2ac4f2_3
     - libpango-devel =1.58.2 =haa2d88b_3
     - libpng =1.6.59 =hf5e6511_0
-    - libpq =19.0 =h0a198e3_1
+    - libpq =19.0 =h2f0db38_2
     - libpython =3.11.18 =h0677fcb_0_cpython
     - libraqm =0.11.0 =h45af499_0
     - libsodium =1.0.22 =h74c22ad_3
     - libspatialindex =2.1.0 =hdca3b7d_2
-    - libsqlite =3.54.1 =hca69786_0
-    - libtiff =4.7.2 =h87d37ca_2
+    - libsqlite =3.54.1 =h9f98c0b_1
+    - libtiff =4.7.2 =h2d8d499_3
     - libvorbis =1.3.7 =h81086ad_2
     - libwebp =1.6.0 =h25fcef4_2
     - libwebp-base =1.6.0 =h202fb40_1
     - libxcb =1.17.0 =hbffa61f_3
-    - libxml2 =2.15.4 =h550178d_1
-    - libxml2-16 =2.15.4 =heb56d2d_1
+    - libxml2 =2.15.4 =h70d4af1_2
+    - libxml2-16 =2.15.4 =ha49afa4_2
     - libzlib =1.3.2 =h8088a28_3
     - llvm-openmp =23.1.6 =hdb3d66b_0
     - lsprotocol =2025.0.0 =pyhe01879c_0
@@ -278,7 +278,7 @@ requirements:
     - qdarkstyle =3.2.3 =pyhd8ed1ab_1
     - qhull =2020.2 =h48a1422_6
     - qstylizer =0.2.4 =pyhff2d567_0
-    - qt-main =5.15.15 =h2e8da00_9
+    - qt-main =5.15.15 =hb57cc52_10
     - qt-webengine =5.15.15 =h5422c0a_1
     - qtawesome =1.4.2 =pyh9208f05_0
     - qtconsole =5.7.2 =pyhd8ed1ab_0
@@ -289,7 +289,7 @@ requirements:
     - requests =2.34.2 =pyhcf101f3_0
     - rich =15.0.0 =pyhcf101f3_0
     - roman-numerals =4.1.0 =pyhd8ed1ab_0
-    - rope =1.15.2 =pyh5ded981_0
+    - rope =1.16.0 =pyh5ded981_0
     - rpds-py =2026.9.1 =py311h4ce0b4c_1
     - rtree =1.4.1 =pyh11ca60a_0
     - ruff =0.16.10 =hc57303c_0
@@ -341,7 +341,7 @@ requirements:
     - zeromq =4.3.5 =h6eb0046_12
     - zipp =4.1.2 =pyh5ded981_0
     - zlib-ng =2.3.3 =h31dac16_1
-    - zstd =1.5.7 =hf451053_7
+    - zstd =1.6.0 =hc9dc16f_0
 
 about:
   home: https://github.com/Semi-ATE/maxiconda-envs

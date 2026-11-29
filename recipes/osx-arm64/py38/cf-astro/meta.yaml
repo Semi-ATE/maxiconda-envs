@@ -34,7 +34,7 @@ requirements:
     - backcall =0.2.0 =pyh9f0ad1d_0
     - bzip2 =1.0.8 =h4e30115_10
     - ca-certificates =2026.11.20 =hbd8a1cb_0
-    - cairo =1.18.6 =h580cee5_0
+    - cairo =1.18.6 =hf699903_2
     - cloudpickle =3.1.0 =pyhd8ed1ab_1
     - comm =0.2.2 =pyhd8ed1ab_0
     - cyrus-sasl =2.1.28 =hb961e35_1
@@ -55,7 +55,7 @@ requirements:
     - graphite2 =1.3.15 =h784d473_1
     - gst-plugins-base =1.26.11 =hda1d4dc_0
     - gstreamer =1.26.11 =h087694b_0
-    - icu =78.3 =py310h579977c_2
+    - icu =79.1 =py311h7f96da7_0
     - importlib-metadata =8.5.0 =pyha770c72_0
     - ipykernel =6.29.5 =pyh57ce528_0
     - ipython =8.12.2 =pyhd1c38e8_0
@@ -64,8 +64,8 @@ requirements:
     - jupyter_core =5.8.1 =pyh31011fe_0
     - krb5 =1.22.2 =h34f8a20_2
     - libclang-cpp18.1 =18.1.8 =default_hf3020a7_18
-    - libclang-cpp23.1 =23.1.6 =default_h8bbc02d_0
-    - libclang13 =23.1.6 =default_h0ef62b6_0
+    - libclang-cpp23.1 =23.1.6 =default_h4132f09_1
+    - libclang13 =23.1.6 =default_hd4fdf73_1
     - libcxx =23.1.6 =hc645fd0_0
     - libedit =3.1.20260512 =pl5321h26f1114_0
     - libexpat =2.11.0 =h367fcd6_0
@@ -73,14 +73,14 @@ requirements:
     - libfreetype =2.14.3 =hce30654_2
     - libfreetype6 =2.14.3 =h2ed5691_2
     - libglib =2.90.0 =hccd281b_0
-    - libharfbuzz =15.0.0 =hcda0f7c_0
-    - libharfbuzz-devel =15.0.0 =hcda0f7c_0
+    - libharfbuzz =15.1.0 =h3aa0ed0_0
+    - libharfbuzz-devel =15.1.0 =h3aa0ed0_0
     - libiconv =1.18 =he4c29f2_3
     - libintl =0.25.1 =hae62183_2
     - libintl-devel =0.25.1 =hae62183_2
     - libjpeg-turbo =3.2.1 =hb001647_0
-    - libllvm18 =18.1.8 =default_h8e162e0_12
-    - libllvm23 =23.1.6 =h759d1ac_0
+    - libllvm18 =18.1.8 =default_hc87a70f_13
+    - libllvm23 =23.1.6 =hf2e99a3_1
     - liblzma =5.8.3 =h8088a28_1
     - liblzma-devel =5.8.3 =h8088a28_1
     - libntlm =1.8 =h602ebc4_3
@@ -89,12 +89,12 @@ requirements:
     - libpango =1.58.2 =hc2ac4f2_3
     - libpango-devel =1.58.2 =haa2d88b_3
     - libpng =1.6.59 =hf5e6511_0
-    - libpq =19.0 =h0a198e3_1
+    - libpq =19.0 =h2f0db38_2
     - libsodium =1.0.18 =h27ca646_1
-    - libsqlite =3.54.1 =hca69786_0
+    - libsqlite =3.54.1 =h9f98c0b_1
     - libvorbis =1.3.7 =h81086ad_2
-    - libxml2 =2.15.4 =h550178d_1
-    - libxml2-16 =2.15.4 =heb56d2d_1
+    - libxml2 =2.15.4 =h70d4af1_2
+    - libxml2-16 =2.15.4 =ha49afa4_2
     - libzlib =1.3.2 =h8088a28_3
     - matplotlib-inline =0.1.7 =pyhd8ed1ab_0
     - ncurses =6.6 =he64c551_1
@@ -124,7 +124,7 @@ requirements:
     - python_abi =3.8 =9_cp38
     - pyxdg =0.28 =pyhd8ed1ab_0
     - pyzmq =26.2.0 =py38h7e0d939_0
-    - qt-main =5.15.15 =h2e8da00_9
+    - qt-main =5.15.15 =hb57cc52_10
     - readline =8.3 =h8b90a29_1
     - setuptools =75.3.0 =pyhd8ed1ab_0
     - sip =6.8.3 =py38hb9fa5a8_0
@@ -144,7 +144,7 @@ requirements:
     - xz-tools =5.8.3 =h8088a28_1
     - zeromq =4.3.5 =hebf3989_1
     - zipp =3.21.0 =pyhd8ed1ab_0
-    - zstd =1.5.7 =hf451053_7
+    - zstd =1.6.0 =hc9dc16f_0
 
 about:
   home: https://github.com/Semi-ATE/maxiconda-envs

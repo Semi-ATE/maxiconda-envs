@@ -47,7 +47,7 @@ requirements:
     - brotli-python =1.1.0 =py39ha51f57c_3
     - bzip2 =1.0.8 =h0ad9c76_10
     - ca-certificates =2026.11.20 =h4c7d964_0
-    - cairo =1.18.6 =h477c42c_0
+    - cairo =1.18.6 =h26ed7c7_2
     - certifi =2025.8.3 =pyhd8ed1ab_0
     - cffi =1.17.1 =py39ha55e580_0
     - charset-normalizer =3.5.3 =hdf863ae_0
@@ -80,7 +80,7 @@ requirements:
     - hpack =4.1.0 =pyhd8ed1ab_0
     - hyperframe =6.1.0 =pyhd8ed1ab_0
     - hyperlink =21.0.0 =pyh29332c3_1
-    - icu =78.3 =h5112557_2
+    - icu =79.1 =h5112557_0
     - idna =3.11 =pyhf9edf01_1
     - importlib-metadata =8.7.0 =pyhe01879c_1
     - incremental =24.7.2 =pyhd8ed1ab_1
@@ -90,14 +90,14 @@ requirements:
     - jupyter_client =8.6.3 =pyhd8ed1ab_1
     - jupyter_core =5.8.1 =pyh5737063_0
     - krb5 =1.22.2 =h719d79b_2
-    - libclang13 =23.1.6 =default_h9959247_0
+    - libclang13 =23.1.6 =default_h552c0b6_1
     - libexpat =2.11.0 =h5461014_0
     - libffi =3.7.0 =h3d046cb_1
     - libfreetype =2.14.3 =h57928b3_2
     - libfreetype6 =2.14.3 =hdbac1cb_2
     - libglib =2.90.2 =h7c262e9_0
-    - libharfbuzz =15.0.0 =h03b5201_0
-    - libharfbuzz-devel =15.0.0 =h03b5201_0
+    - libharfbuzz =15.2.0 =h9acc90c_0
+    - libharfbuzz-devel =15.2.0 =h9acc90c_0
     - libiconv =1.18 =hc1393d2_3
     - libintl =0.22.5 =h5728263_4
     - libintl-devel =0.22.5 =h5728263_4
@@ -110,8 +110,8 @@ requirements:
     - libsodium =1.0.18 =h8d14728_1
     - libsqlite =3.54.1 =hf5d6505_101
     - libvorbis =1.3.7 =h5112557_2
-    - libxml2 =2.15.4 =he095d88_1
-    - libxml2-16 =2.15.4 =h3cfd58e_1
+    - libxml2 =2.15.4 =hf08daa0_2
+    - libxml2-16 =2.15.4 =hff74698_2
     - libzlib =1.3.2 =hfd05255_3
     - llvm-openmp =23.1.6 =ha52be66_0
     - markupsafe =3.0.2 =py39hf73967f_1
@@ -142,7 +142,7 @@ requirements:
     - python_abi =3.9 =9_cp39
     - pywin32 =311 =py39h5fb4b08_0
     - pyzmq =26.2.0 =py39h03e5c00_1
-    - qt-main =5.15.15 =h019df52_9
+    - qt-main =5.15.15 =h4ce2d5e_10
     - service-identity =24.2.0 =pyha770c72_1
     - service_identity =24.2.0 =hd8ed1ab_1
     - setuptools =80.9.0 =pyhff2d567_0
@@ -175,7 +175,7 @@ requirements:
     - zlib =1.3.2 =hfd05255_3
     - zope.interface =7.2 =py39ha55e580_0
     - zstandard =0.23.0 =py39h0802e32_3
-    - zstd =1.5.7 =h534d264_7
+    - zstd =1.6.0 =h49982e4_0
 
 about:
   home: https://github.com/Semi-ATE/maxiconda-envs
