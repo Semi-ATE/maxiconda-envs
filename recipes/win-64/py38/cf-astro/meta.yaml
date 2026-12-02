@@ -48,7 +48,7 @@ requirements:
     - fontconfig =2.18.4 =hbf4c354_0
     - fonts-conda-ecosystem =1 =0
     - fonts-conda-forge =1 =hc364b38_1
-    - freetype =2.14.3 =h57928b3_2
+    - freetype =2.15.0 =h57928b3_0
     - fribidi =1.0.18 =hfd05255_0
     - glib =2.90.2 =h1b50a59_0
     - glib-tools =2.90.2 =h56b7753_0
@@ -66,8 +66,8 @@ requirements:
     - libclang13 =23.1.6 =default_h552c0b6_1
     - libexpat =2.11.0 =h5461014_0
     - libffi =3.7.0 =h3d046cb_1
-    - libfreetype =2.14.3 =h57928b3_2
-    - libfreetype6 =2.14.3 =hdbac1cb_2
+    - libfreetype =2.15.0 =h57928b3_0
+    - libfreetype6 =2.15.0 =h4182333_0
     - libglib =2.90.2 =h7c262e9_0
     - libharfbuzz =15.2.0 =h9acc90c_0
     - libharfbuzz-devel =15.2.0 =h9acc90c_0
@@ -87,7 +87,7 @@ requirements:
     - libxml2 =2.15.4 =hf08daa0_2
     - libxml2-16 =2.15.4 =hff74698_2
     - libzlib =1.3.2 =hfd05255_3
-    - llvm-openmp =23.1.6 =ha52be66_0
+    - llvm-openmp =23.1.7 =ha52be66_0
     - matplotlib-inline =0.1.7 =pyhd8ed1ab_0
     - nest-asyncio =1.6.0 =pyhd8ed1ab_0
     - openssl =3.6.5 =hf411b9b_0

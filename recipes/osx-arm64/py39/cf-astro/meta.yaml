@@ -48,7 +48,7 @@ requirements:
     - fontconfig =2.18.3 =h81aa574_1
     - fonts-conda-ecosystem =1 =0
     - fonts-conda-forge =1 =hc364b38_1
-    - freetype =2.14.3 =hce30654_2
+    - freetype =2.15.0 =hce30654_0
     - fribidi =1.0.18 =hb001647_0
     - glib =2.90.0 =h37000cc_0
     - glib-tools =2.90.0 =h06d1d6c_0
@@ -66,12 +66,12 @@ requirements:
     - libclang-cpp18.1 =18.1.8 =default_hf3020a7_18
     - libclang-cpp23.1 =23.1.6 =default_h4132f09_1
     - libclang13 =23.1.6 =default_hd4fdf73_1
-    - libcxx =23.1.6 =hc645fd0_0
+    - libcxx =23.1.7 =hc645fd0_0
     - libedit =3.1.20260512 =pl5321h26f1114_0
     - libexpat =2.11.0 =h367fcd6_0
     - libffi =3.7.0 =h47dc5ef_1
-    - libfreetype =2.14.3 =hce30654_2
-    - libfreetype6 =2.14.3 =h2ed5691_2
+    - libfreetype =2.15.0 =hce30654_0
+    - libfreetype6 =2.15.0 =h2127bc0_0
     - libglib =2.90.0 =hccd281b_0
     - libharfbuzz =15.1.0 =h3aa0ed0_0
     - libharfbuzz-devel =15.1.0 =h3aa0ed0_0
@@ -80,7 +80,7 @@ requirements:
     - libintl-devel =0.25.1 =hae62183_2
     - libjpeg-turbo =3.2.1 =hb001647_0
     - libllvm18 =18.1.8 =default_hc87a70f_13
-    - libllvm23 =23.1.6 =hf2e99a3_1
+    - libllvm23 =23.1.7 =hf2e99a3_0
     - liblzma =5.8.3 =h8088a28_1
     - libntlm =1.8 =h602ebc4_3
     - libogg =1.3.5 =h48c0fde_1
@@ -88,7 +88,7 @@ requirements:
     - libpango =1.58.2 =hc2ac4f2_3
     - libpango-devel =1.58.2 =haa2d88b_3
     - libpng =1.6.59 =hf5e6511_0
-    - libpq =19.0 =h2f0db38_2
+    - libpq =19.0 =h89d268e_3
     - libsodium =1.0.18 =h27ca646_1
     - libsqlite =3.54.1 =h9f98c0b_1
     - libvorbis =1.3.7 =h81086ad_2

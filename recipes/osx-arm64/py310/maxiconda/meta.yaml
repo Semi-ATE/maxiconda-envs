@@ -133,7 +133,7 @@ requirements:
     - fonts-conda-forge =1 =hc364b38_1
     - fonttools =4.63.0 =py310hb46c203_0
     - fqdn =1.5.1 =pyhd8ed1ab_1
-    - freetype =2.14.3 =hce30654_2
+    - freetype =2.15.0 =hce30654_0
     - fribidi =1.0.18 =hb001647_0
     - frozenlist =1.8.0 =py310hb0559e5_0
     - gcc_impl_osx-arm64 =16.2.0 =hff32234_7
@@ -193,16 +193,16 @@ requirements:
     - libclang13 =23.1.6 =default_h0ef62b6_0
     - libcompiler-rt =23.1.6 =hdb3d66b_0
     - libcurl =8.23.0 =h6651222_0
-    - libcxx =23.1.6 =hc645fd0_0
-    - libcxx-devel =23.1.6 =h6dc3340_0
-    - libcxx-headers =23.1.6 =h707e725_0
+    - libcxx =23.1.7 =hc645fd0_0
+    - libcxx-devel =23.1.7 =h6dc3340_0
+    - libcxx-headers =23.1.7 =h707e725_0
     - libdeflate =1.26 =h72bfca4_0
     - libedit =3.1.20260512 =pl5321h26f1114_0
     - libev =4.33 =h1a92334_3
     - libexpat =2.11.0 =h367fcd6_0
     - libffi =3.7.0 =h47dc5ef_1
-    - libfreetype =2.14.3 =hce30654_2
-    - libfreetype6 =2.14.3 =h2ed5691_2
+    - libfreetype =2.15.0 =hce30654_0
+    - libfreetype6 =2.15.0 =h2127bc0_0
     - libgcc =16.2.0 =h3cf6597_7
     - libgcc-devel_osx-arm64 =16.2.0 =ha15413b_107
     - libgettextpo =0.25.1 =hae62183_2
@@ -241,7 +241,7 @@ requirements:
     - libxml2 =2.15.4 =h550178d_1
     - libxml2-16 =2.15.4 =heb56d2d_1
     - libzlib =1.3.2 =h8088a28_3
-    - llvm-openmp =23.1.6 =hdb3d66b_0
+    - llvm-openmp =23.1.7 =ha11b98b_0
     - llvm-tools =23.1.6 =hdb3d66b_0
     - llvm-tools-23 =23.1.6 =h79441dc_0
     - llvmlite =0.49.0 =py310hc34c7ba_2
@@ -332,13 +332,13 @@ requirements:
     - r-codetools =0.2_20 =r45hc72bb7e_2
     - r-colorspace =2.1_3 =r45hbe92478_0
     - r-commonmark =2.0.0 =r45h6168396_1
-    - r-conflicted =1.2.0 =r45h785f33e_3
+    - r-conflicted =1.2.1 =r45h9cad52b_0
     - r-cpp11 =0.5.5 =r45h785f33e_0
     - r-crayon =1.5.3 =r45hc72bb7e_2
     - r-crul =1.6.0 =r45hc72bb7e_1
     - r-curl =8.2.0 =r45h6775000_0
     - r-data.table =1.18.6.1 =r45hadbbe95_0
-    - r-dbi =1.3.0 =r45hc72bb7e_0
+    - r-dbi =1.4.0 =r45hacb3a79_0
     - r-dbplyr =2.6.0 =r45hc72bb7e_0
     - r-diagram =1.6.5 =r45ha770c72_4
     - r-digest =0.6.39 =r45hc1cd577_0

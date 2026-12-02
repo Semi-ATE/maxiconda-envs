@@ -46,7 +46,7 @@ requirements:
     - statsmodels =0.14.5 =py39hbbd48fb_0
     - xgboost =2.1.4 =cpu_pyhc1a9e11_2
 
-    # 402 secondary packages :
+    # 398 secondary packages :
     - _openmp_mutex =4.5 =8_kmp_llvm
     - _py-xgboost-mutex =2.0 =cpu_0
     - _python_abi3_support =1.0 =hd8ed1ab_3
@@ -112,7 +112,7 @@ requirements:
     - cymem =2.0.11 =py39hdf37715_0
     - cyrus-sasl =2.1.28 =h610c526_0
     - cython-blis =1.3.0 =py39h86e9f7f_0
-    - databricks-cli =0.17.7 =pyhd8ed1ab_0
+    - databricks-cli =0.17.8 =pyhd8ed1ab_0
     - datefinder =0.7.3 =pyhd8ed1ab_1
     - debugpy =1.8.16 =py39h6581403_0
     - decorator =5.2.1 =pyhd8ed1ab_0
@@ -132,7 +132,7 @@ requirements:
     - fonts-conda-ecosystem =1 =0
     - fonts-conda-forge =1 =hc364b38_1
     - fonttools =4.59.1 =py39h2753485_0
-    - freetype =2.14.3 =h694c41f_2
+    - freetype =2.15.0 =h694c41f_0
     - fribidi =1.0.18 =hd115831_0
     - fsspec =2025.7.0 =pyhd8ed1ab_0
     - fst-pso =1.8.1 =pyhd8ed1ab_0
@@ -157,12 +157,9 @@ requirements:
     - gtk3 =3.24.43 =h5e629aa_6
     - gts =0.7.6 =h5f5a17e_5
     - gunicorn =23.0.0 =py39h6e9494a_1
-    - h2 =4.2.0 =pyhd8ed1ab_0
     - harfbuzz =12.2.0 =hc5d3ef4_0
     - hicolor-icon-theme =0.17 =h9b258c2_4
-    - hpack =4.1.0 =pyhd8ed1ab_0
     - htmlmin =0.1.12 =pyhca7485f_2
-    - hyperframe =6.1.0 =pyhd8ed1ab_0
     - hyperlink =21.0.0 =pyh29332c3_1
     - icu =75.1 =h120a0e1_0
     - idna =3.11 =pyhf9edf01_1
@@ -210,15 +207,15 @@ requirements:
     - libclang13 =21.1.0 =default_h7f9524c_1
     - libcrc32c =1.1.2 =h484783a_1
     - libcurl =8.18.0 =h9348e2b_0
-    - libcxx =23.1.6 =h88b51c2_0
+    - libcxx =23.1.7 =h88b51c2_0
     - libdeflate =1.26 =hb7db194_0
     - libedit =3.1.20260512 =pl5321hba2e2ab_0
     - libev =4.33 =ha3d0635_3
     - libevent =2.1.12 =hf6fecaa_2
     - libexpat =2.11.0 =h3332baf_0
     - libffi =3.7.0 =h6b3a05b_1
-    - libfreetype =2.14.3 =h694c41f_2
-    - libfreetype6 =2.14.3 =h8afe040_2
+    - libfreetype =2.15.0 =h694c41f_0
+    - libfreetype6 =2.15.0 =h226b024_0
     - libgcc =16.2.0 =h13771c8_7
     - libgd =2.3.3 =h8555400_11
     - libgfortran =16.2.0 =h7e5c614_7
@@ -265,7 +262,7 @@ requirements:
     - libxml2 =2.13.9 =he1bc88e_0
     - libxslt =1.1.43 =h59ddae0_0
     - libzlib =1.3.2 =hbb4bfdb_3
-    - llvm-openmp =23.1.6 =h8c1e6b9_0
+    - llvm-openmp =23.1.7 =h6158462_0
     - llvmlite =0.43.0 =py39h164c851_1
     - lxml =6.0.0 =py39he07ef2a_0
     - lz4-c =1.10.0 =hc569e58_2
@@ -425,7 +422,7 @@ requirements:
     - ujson =5.10.0 =py39h7c0e7c0_1
     - umap-learn =0.5.9.post2 =py39h6e9494a_0
     - unicodedata2 =16.0.0 =py39h80efdc8_0
-    - urllib3 =2.5.0 =pyhd8ed1ab_0
+    - urllib3 =1.26.19 =pyhd8ed1ab_0
     - visions =0.7.1 =pyhd8ed1ab_0
     - w3lib =2.3.1 =pyhd8ed1ab_0
     - wasabi =1.1.3 =pyhd8ed1ab_1
@@ -447,7 +444,6 @@ requirements:
     - zipp =3.23.0 =pyhd8ed1ab_0
     - zlib =1.3.2 =hbb4bfdb_3
     - zope.interface =7.2 =py39h80efdc8_0
-    - zstandard =0.23.0 =py39hb1cfd32_3
     - zstd =1.5.7 =hbc1a06c_7
 
 about:

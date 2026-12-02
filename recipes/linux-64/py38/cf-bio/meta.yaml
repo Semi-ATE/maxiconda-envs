@@ -74,7 +74,7 @@ requirements:
     - fonts-conda-ecosystem =1 =0
     - fonts-conda-forge =1 =hc364b38_1
     - fonttools =4.53.1 =py38h2019614_0
-    - freetype =2.14.3 =ha770c72_2
+    - freetype =2.15.0 =ha770c72_0
     - freetype-py =2.3.0 =pyhd8ed1ab_0
     - glew =2.1.0 =h9c3ff4c_2
     - glib =2.90.2 =hdecbc42_0
@@ -133,8 +133,8 @@ requirements:
     - libexpat =2.11.0 =hd2095e1_0
     - libffi =3.7.0 =h81df57d_1
     - libflac =1.5.0 =he200343_1
-    - libfreetype =2.14.3 =ha770c72_2
-    - libfreetype6 =2.14.3 =h5e6c136_2
+    - libfreetype =2.15.0 =ha770c72_0
+    - libfreetype6 =2.15.0 =h5e6c136_0
     - libgcc =16.2.0 =ha9f2e26_7
     - libgcc-ng =16.2.0 =h69a702a_7
     - libgfortran =16.2.0 =h69a702a_7
@@ -167,7 +167,7 @@ requirements:
     - libsndfile =1.2.2 =hbc6d301_3
     - libsodium =1.0.18 =h36c2ea0_1
     - libsqlite =3.53.4 =h0737f62_102
-    - libssh2 =1.11.1 =h6154650_1
+    - libssh2 =1.11.1 =h6154650_2
     - libstdcxx =16.2.0 =h934c35e_7
     - libstdcxx-ng =16.2.0 =hdf11a46_7
     - libsystemd0 =262.2 =h26e0ef7_2
