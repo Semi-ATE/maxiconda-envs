@@ -48,11 +48,11 @@ requirements:
     - pyyaml =6.0.3 =py312h6fa65f5_4
     - qdarkstyle =3.2.3 =pyhd8ed1ab_1
     - qtawesome =1.4.2 =pyh9208f05_0
-    - r-base =4.5.3 =h8f9d46f_6
+    - r-base =4.5.3 =h88064f4_9
     - r-essentials =4.5 =r45hd8ed1ab_2006
-    - regex =2026.11.30 =py312hf7cb1f0_0
+    - regex =2026.12.2 =py312hf7cb1f0_0
     - requests =2.34.2 =pyhcf101f3_0
-    - rust =1.100.0 =h9f373b0_0
+    - rust =1.100.1 =h72017ee_0
     - scipy =1.18.1 =py312hbeecc1a_4
     - semi-ate-stdf =0.1.28 =pyhd8ed1ab_1
     - spyder-kernels =3.1.7 =win_pyh7428d3b_0
@@ -64,7 +64,7 @@ requirements:
     - xlsxwriter =3.2.9 =pyhd8ed1ab_0
     - xmltodict =1.0.5 =pyh5ded981_0
 
-    # 499 secondary packages :
+    # 498 secondary packages :
     - _openmp_mutex =4.5 =20_gnu
     - _python_abi3_support =1.0 =hd8ed1ab_3
     - _r-mutex =1.0.1 =anacondar_1
@@ -80,8 +80,8 @@ requirements:
     - async-lru =2.4.0 =pyh5ded981_0
     - attrs =26.1.0 =pyhcf101f3_0
     - babel =2.19.0 =pyh5ded981_0
-    - backports.zstd =1.8.1 =py312hd779a10_0
-    - binutils_impl_win-64 =2.46.1 =default_ha84baeb_103
+    - backports.zstd =1.8.1 =py312h64d4cda_1
+    - binutils_impl_win-64 =2.46.1 =bootstrap_h173839c_3
     - bleach =6.4.0 =pyhcf101f3_0
     - bleach-with-css =6.4.0 =hac0b51c_0
     - boltons =26.2.0 =pyhd8ed1ab_0
@@ -92,7 +92,7 @@ requirements:
     - ca-certificates =2026.11.20 =h4c7d964_0
     - cached-property =2.0.1 =pyhcf101f3_0
     - cached_property =2.0.1 =pyhcf101f3_0
-    - cairo =1.18.6 =h477c42c_0
+    - cairo =1.18.6 =h26ed7c7_2
     - certifi =2026.11.20 =pyhd8ed1ab_0
     - cffi =2.1.1 =py312he06e257_4
     - charset-normalizer =3.5.3 =hdf863ae_0
@@ -113,7 +113,7 @@ requirements:
     - conda-recipe-manager =0.10.6 =pyhd8ed1ab_1
     - conda-self =0.3.0 =pyhd8ed1ab_0
     - conda-souschef =3.0.1 =pyhd8ed1ab_0
-    - contourpy =1.4.0 =py312h78d62e6_2
+    - contourpy =1.4.0 =py312hcdc3c8d_3
     - cpp-expected =1.3.1 =h477610d_1
     - cpython =3.12.16 =py312hd8ed1ab_0
     - curl =8.23.0 =hbbc124c_1
@@ -134,7 +134,7 @@ requirements:
     - fontconfig =2.18.4 =hbf4c354_0
     - fonts-conda-ecosystem =1 =0
     - fonts-conda-forge =1 =hc364b38_1
-    - fonttools =4.69.1 =py312h86e620d_0
+    - fonttools =4.69.1 =py312h86e620d_1
     - fqdn =1.6.0 =pyh5ded981_0
     - freetype =2.15.0 =h57928b3_0
     - fribidi =1.0.18 =hfd05255_0
@@ -147,7 +147,7 @@ requirements:
     - glib =2.90.2 =h1b50a59_0
     - glib-tools =2.90.2 =h56b7753_0
     - graphite2 =1.3.15 =h5112557_1
-    - gsl =2.7 =hdfb1a43_0
+    - gsl =2.8 =hdcf5c8b_2
     - gst-plugins-base =1.26.11 =h88486b4_0
     - gstreamer =1.26.11 =hae9036a_0
     - gxx_impl_win-64 =16.2.0 =hdbe55fc_7
@@ -159,7 +159,7 @@ requirements:
     - httpx =0.29.0 =pyhd8ed1ab_0
     - httpx2 =2.12.0 =pyhe5d96d1_1
     - hyperframe =6.1.0 =pyhd8ed1ab_0
-    - icu =78.3 =h5112557_2
+    - icu =79.1 =h5112557_0
     - idna =3.20 =pyh5ded981_0
     - importlib-metadata =10.0.0 =pyh5ded981_0
     - iniconfig =2.3.1 =pyhd8ed1ab_0
@@ -179,24 +179,24 @@ requirements:
     - jupyter_events =0.12.1 =pyhcf101f3_0
     - jupyter_server =2.21.1 =pyh5ded981_0
     - jupyter_server_terminals =0.5.4 =pyhcf101f3_0
-    - jupyterlab =4.6.6 =pyhd8ed1ab_0
+    - jupyterlab =4.6.7 =pyhd8ed1ab_0
     - jupyterlab_pygments =0.3.0 =pyhd8ed1ab_2
     - jupyterlab_server =2.28.1 =pyh5ded981_0
-    - kiwisolver =1.5.1 =py312h78d62e6_4
+    - kiwisolver =1.5.1 =py312hcdc3c8d_5
     - krb5 =1.22.2 =h719d79b_2
     - lark =1.3.1 =pyhd8ed1ab_0
     - lcms2 =2.20 =hf2c6c5f_0
-    - ld_impl_win-64 =2.46.1 =default_hfd38196_103
+    - ld_impl_win-64 =2.46.1 =bootstrap_h8c62646_3
     - lerc =4.3.0 =hd936e49_0
-    - libarchive =3.8.11 =gpl_hcdebe0b_101
+    - libarchive =3.8.11 =gpl_hbd9c514_102
     - libblas =3.11.0 =12_h8455456_mkl
     - libbrotlicommon =1.2.1 =hf02afa3_1
     - libbrotlidec =1.2.1 =h84f9c24_1
     - libbrotlienc =1.2.1 =he2a975b_1
     - libcblas =3.11.0 =12_h2a3cdd5_mkl
-    - libclang13 =23.1.6 =default_h9959247_0
+    - libclang13 =23.1.7 =default_h552c0b6_0
     - libcurl =8.23.0 =hbbc124c_1
-    - libdeflate =1.26 =h1a1d4e4_0
+    - libdeflate =1.27 =h22eda64_0
     - libexpat =2.11.0 =h5461014_0
     - libffi =3.7.0 =h3d046cb_1
     - libfreetype =2.15.0 =h57928b3_0
@@ -207,8 +207,8 @@ requirements:
     - libgfortran5 =16.2.0 =h7c9de5e_7
     - libglib =2.90.2 =h7c262e9_0
     - libgomp =16.2.0 =h8ee18e1_7
-    - libharfbuzz =15.0.0 =h03b5201_0
-    - libharfbuzz-devel =15.0.0 =h03b5201_0
+    - libharfbuzz =15.2.0 =h9acc90c_0
+    - libharfbuzz-devel =15.2.0 =h9acc90c_0
     - libhwloc =2.15.0 =default_hae90fe0_1001
     - libiconv =1.18 =hc1393d2_3
     - libintl =0.22.5 =h5728263_4
@@ -216,36 +216,36 @@ requirements:
     - libjpeg-turbo =3.2.1 =hfd05255_0
     - liblapack =3.11.0 =12_hf9ab0e9_mkl
     - liblzma =5.8.3 =hfd05255_1
-    - libmamba =2.10.0 =py312h8b85f4c_4
-    - libmamba-spdlog =2.10.0 =h55dc886_4
-    - libmambapy =2.10.0 =py312h9aaad34_4
+    - libmamba =2.10.0 =py312ha4b9f0b_5
+    - libmamba-spdlog =2.10.0 =h65d3620_5
+    - libmambapy =2.10.0 =py312hb1fbab2_5
     - libmsgpack-c =6.1.0 =h5112557_7
     - libnghttp2 =1.71.0 =h5112557_0
     - libogg =1.3.5 =h2466b09_1
     - libpango =1.58.2 =h02b4fad_3
     - libpango-devel =1.58.2 =h7637d1b_3
     - libpng =1.6.59 =hdc8cecf_0
-    - libpsl =0.23.1 =h9b16d47_1
+    - libpsl =0.23.1 =h4dcadd6_2
     - libpython =3.12.16 =hfb4101e_0_cpython
-    - libraqm =0.11.0 =h50d6d30_0
+    - libraqm =0.11.0 =h559be38_1
     - libsodium =1.0.22 =h6a83c73_3
     - libsolv =0.7.41 =h8883371_0
     - libsqlite =3.54.1 =hf5d6505_101
     - libssh2 =1.11.1 =h734d217_2
     - libstdcxx =16.2.0 =hae5796f_7
     - libstdcxx-devel_win-64 =16.2.0 =h230208c_107
-    - libtiff =4.7.2 =hef6d50c_2
+    - libtiff =4.7.2 =h6a3b6d3_4
     - libuv =1.52.1 =h6a83c73_1
     - libvorbis =1.3.7 =h5112557_2
     - libvulkan-loader =1.4.363.0 =h477610d_0
     - libwebp-base =1.6.0 =h4d5522a_1
     - libwinpthread =12.0.0.r688.g6b2176247.1 =h57928b3_0
-    - libxml2 =2.15.4 =he095d88_1
-    - libxml2-16 =2.15.4 =h3cfd58e_1
+    - libxml2 =2.15.4 =hf08daa0_2
+    - libxml2-16 =2.15.4 =hff74698_2
     - libxslt =1.1.45 =ha5384fd_1
-    - libzlib =1.3.2 =hfd05255_3
+    - libzlib =1.3.2 =h6590445_4
     - llvm-openmp =23.1.7 =ha52be66_0
-    - llvmlite =0.50.0 =py312h1534abe_1
+    - llvmlite =0.50.0 =py312ha3fe75f_2
     - lz4-c =1.11.1 =h6a83c73_0
     - lzo =2.10 =h6a83c73_1003
     - m2-conda-epoch =20261029 =0_x86_64
@@ -281,7 +281,7 @@ requirements:
     - parso =0.8.7 =pyhcf101f3_0
     - pcre2 =10.49 =h8466c1e_0
     - pillow =13.0.0 =py312h7bb5964_1
-    - pip =26.2.2 =pyh8b19718_2
+    - pip =26.3 =pyh8b19718_0
     - pixman =0.46.4 =h5112557_3
     - pkginfo =2.0 =pyh5ded981_0
     - platformdirs =4.14.9 =pyh5ded981_0
@@ -316,8 +316,8 @@ requirements:
     - pywinpty =3.1.2 =py312h275cf98_1
     - pyzmq =27.3.0 =py312h49eda97_1
     - qhull =2020.2 =h47c9fd8_6
-    - qt-main =5.15.15 =h019df52_9
-    - qt6-main =6.12.1 =pl5321h14eea68_0
+    - qt-main =5.15.15 =h4ce2d5e_10
+    - qt6-main =6.12.1 =pl5321hd7eaefa_2
     - qtpy =2.4.3 =pyhd8ed1ab_1
     - r-askpass =1.2.1 =r45heceb674_1
     - r-assertthat =0.2.1 =r45hc72bb7e_6
@@ -369,7 +369,7 @@ requirements:
     - r-future.apply =1.21.0 =r45hacb3a79_0
     - r-gargle =1.7.0 =r45h9cad52b_0
     - r-generics =0.1.4 =r45hc72bb7e_1
-    - r-ggplot2 =4.0.4 =r45h9cad52b_0
+    - r-ggplot2 =4.0.5 =r45h9cad52b_0
     - r-gistr =0.9.0 =r45hc72bb7e_4
     - r-glmnet =5.0 =r45hf64fc22_0
     - r-globals =0.20.0 =r45hacb3a79_0
@@ -511,7 +511,7 @@ requirements:
     - ruamel.yaml =0.19.1 =pyhcf101f3_0
     - ruamel.yaml.clib =0.2.15 =py312he5662c2_6
     - ruamel.yaml.jinja2 =0.2.7 =pyhd8ed1ab_1
-    - rust-std-x86_64-pc-windows-msvc =1.100.0 =h5a2a77e_0
+    - rust-std-x86_64-pc-windows-msvc =1.100.1 =h5a2a77e_0
     - send2trash =2.2.0 =pyhe2676ad_0
     - setuptools =84.2.1 =pyhe730653_0
     - simdjson =5.3.0 =h18f690b_0
@@ -533,7 +533,7 @@ requirements:
     - toml =0.10.2 =pyhcf101f3_3
     - tomli =2.5.0 =pyh5ded981_0
     - tomli-w =1.2.0 =pyhd8ed1ab_0
-    - tornado =6.6.1 =py312hf7cb1f0_1
+    - tornado =6.6.2 =py312hf7cb1f0_0
     - traitlets =5.16.1 =pyhcf101f3_0
     - truststore =0.10.5 =pyh5ded981_0
     - typing-extensions =4.16.0 =h69aa097_0
@@ -543,13 +543,12 @@ requirements:
     - tzdata =2026e =h5d301ff_0
     - ucrt =10.0.26100.0 =h57928b3_0
     - unearth =0.19.0 =pyhd8ed1ab_0
-    - unicodedata2 =18.0.0 =py312he06e257_1
+    - unicodedata2 =18.0.0 =py312hcd56023_2
     - uri-template =1.3.0 =pyhd8ed1ab_1
     - urllib3 =2.8.0 =pyh5ded981_1
     - vc =14.5 =h17caf24_45
     - vc14_runtime =14.52.37029 =hfcedb63_45
     - vcomp14 =14.52.37029 =h54d7a3b_45
-    - vs2015_runtime =14.52.37029 =h17caf24_45
     - wcwidth =0.9.5 =py311h4b13a33_0
     - webcolors =25.10.0 =pyhd8ed1ab_0
     - webencodings =0.6.1 =pyh5ded981_0
@@ -561,9 +560,9 @@ requirements:
     - yarl =1.25.1 =py312h05f76fc_1
     - zeromq =4.3.5 =h3a581c9_12
     - zipp =4.1.2 =pyh5ded981_0
-    - zlib =1.3.2 =hfd05255_3
+    - zlib =1.3.2 =h6590445_4
     - zlib-ng =2.3.3 =h0261ad2_1
-    - zstd =1.5.7 =h534d264_7
+    - zstd =1.6.0 =h49982e4_0
 
 about:
   home: https://github.com/Semi-ATE/maxiconda-envs
