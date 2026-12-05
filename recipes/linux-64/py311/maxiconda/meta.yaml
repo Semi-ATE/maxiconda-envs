@@ -31,7 +31,7 @@ requirements:
     - bitarray =3.12.5 =py311h194be0f_0
     - cython =3.3.2 =py311hb880519_0
     - grayskull =3.2.0 =pyhc364b38_0
-    - hypothesis =6.170.27 =py311hf77984d_0
+    - hypothesis =6.170.28 =py311hf77984d_1
     - ipython =9.19.1 =pyh53cf698_0
     - jinja2 =3.1.6 =pyhcf101f3_1
     - matplotlib =3.11.2 =py311h968eb38_1
@@ -50,7 +50,7 @@ requirements:
     - qtawesome =1.4.2 =pyh9208f05_0
     - r-base =4.5.3 =hd9d65d3_7
     - r-essentials =4.5 =r45hd8ed1ab_2006
-    - regex =2026.12.2 =py311h194be0f_0
+    - regex =2026.12.2 =py311h194be0f_1
     - requests =2.34.2 =pyhcf101f3_0
     - rust =1.100.1 =h7b7a376_0
     - scipy =1.17.1 =py311hbe70eeb_1
@@ -62,7 +62,7 @@ requirements:
     - tqdm =4.70.1 =pyhfa0c392_0
     - transitions =0.9.3 =pyhe01879c_0
     - xlsxwriter =3.2.9 =pyhd8ed1ab_0
-    - xmltodict =1.0.5 =pyh5ded981_0
+    - xmltodict =1.0.6 =pyh5ded981_0
 
     # 561 secondary packages :
     - _openmp_mutex =4.5 =20_gnu
@@ -125,7 +125,7 @@ requirements:
     - debugpy =1.8.22 =py311hdfc3925_1
     - defusedxml =0.7.1 =pyhd8ed1ab_0
     - distro =1.9.0 =pyhd8ed1ab_1
-    - double-conversion =3.4.0 =hecca717_0
+    - double-conversion =3.4.0 =hd2095e1_1
     - et_xmlfile =2.0.0 =pyhd8ed1ab_1
     - evalidate =2.1.9 =pyh5ded981_0
     - exceptiongroup =1.3.2 =pyh5ded981_0
@@ -168,11 +168,11 @@ requirements:
     - httpx2 =2.12.0 =pyhe5d96d1_1
     - hyperframe =6.1.0 =pyhd8ed1ab_0
     - icu =78.3 =py310h44b86e0_2
-    - idna =3.20 =pyh5ded981_0
+    - idna =3.21 =pyh5ded981_0
     - importlib-metadata =10.0.0 =pyh5ded981_0
     - iniconfig =2.3.1 =pyhd8ed1ab_0
     - ipykernel =6.31.0 =pyha191276_0
-    - ipython_pygments_lexers =1.1.1 =pyh5ded981_1
+    - ipython_pygments_lexers =1.2.0 =pyh5ded981_0
     - isoduration =20.11.0 =pyhd8ed1ab_1
     - jedi =0.20.1 =pyh5ded981_0
     - json5 =0.17.3 =pyhd8ed1ab_0
@@ -193,7 +193,7 @@ requirements:
     - kernel-headers_linux-64 =6.12.0 =he073ed8_6
     - keyutils =1.6.3 =h7cc23a3_1
     - kiwisolver =1.5.1 =py311h4c6fd42_5
-    - krb5 =1.22.2 =hbc21106_2
+    - krb5 =1.22.3 =hcdfc7bb_1
     - lame =4.0 =h770b6ad_1
     - lark =1.3.1 =pyhd8ed1ab_0
     - lcms2 =2.20 =h9073bf1_0
@@ -211,7 +211,7 @@ requirements:
     - libcups =2.4.20 =h78cb948_0
     - libcurl =8.23.0 =ha042cf0_0
     - libdeflate =1.26 =h351257e_0
-    - libdrm =2.4.129 =h7cc23a3_0
+    - libdrm =2.4.134 =h7cc23a3_0
     - libedit =3.1.20260512 =pl5321h373387f_0
     - libegl =1.7.0 =ha4b6fd6_5
     - libegl-devel =1.7.0 =ha4b6fd6_5
@@ -240,7 +240,7 @@ requirements:
     - libjpeg-turbo =3.2.1 =h7cc23a3_0
     - liblapack =3.11.0 =12_h47877c9_openblas
     - libllvm23 =23.1.6 =h474f4eb_0
-    - liblzma =5.8.3 =hb03c661_1
+    - liblzma =5.8.5 =h7cc23a3_0
     - libmamba =2.10.0 =py311hb0166b3_4
     - libmamba-spdlog =2.10.0 =h9a6e927_4
     - libmambapy =2.10.0 =py311h9ccb5e8_4
@@ -265,7 +265,7 @@ requirements:
     - libsodium =1.0.22 =hebe6cf0_3
     - libsolv =0.7.41 =h72ddc62_0
     - libsqlite =3.54.1 =h13e7031_0
-    - libssh2 =1.11.1 =h6154650_2
+    - libssh2 =1.11.1 =h1814cea_3
     - libstdcxx =16.2.0 =h934c35e_7
     - libstdcxx-devel_linux-64 =16.2.0 =h86e191b_107
     - libsystemd0 =262.2 =h26e0ef7_2
@@ -304,7 +304,7 @@ requirements:
     - ncurses =6.6 =hdb14827_1
     - nest-asyncio =1.6.0 =pyhd8ed1ab_1
     - nlohmann_json-abi =3.12.0 =h0f90c79_2
-    - notebook =7.6.5 =pyh5ded981_0
+    - notebook =7.6.6 =pyh5ded981_0
     - notebook-shim =0.2.4 =pyhd8ed1ab_1
     - nspr =4.41 =h76ac25a_0
     - nss =3.118 =h445c969_0
@@ -487,7 +487,7 @@ requirements:
     - r-rbokeh =0.5.2 =r45hc72bb7e_5
     - r-rcolorbrewer =1.1_3 =r45h785f33e_4
     - r-rcpp =1.1.2 =r45h3697838_0
-    - r-rcppeigen =0.3.4.0.2 =r45h3704496_1
+    - r-rcppeigen =0.5.0.1_1 =r45h1fcd065_0
     - r-readr =2.2.0 =r45h3697838_0
     - r-readxl =1.6.0 =r45h305bd6a_0
     - r-recipes =1.4.0 =r45hacb3a79_0
@@ -588,7 +588,7 @@ requirements:
     - uri-template =1.3.0 =pyhd8ed1ab_1
     - urllib3 =2.8.0 =pyh5ded981_1
     - wayland =1.26.0 =hc1c935e_2
-    - wcwidth =0.9.5 =py311hd139983_0
+    - wcwidth =0.9.6 =py311hd139983_0
     - webcolors =25.10.0 =pyhd8ed1ab_0
     - webencodings =0.6.1 =pyh5ded981_0
     - websocket-client =1.9.2 =pyh5ded981_1
@@ -605,7 +605,7 @@ requirements:
     - xorg-libsm =1.2.6 =h0d788c3_1
     - xorg-libx11 =1.8.14 =hb83e432_0
     - xorg-libxau =1.0.12 =h7cc23a3_2
-    - xorg-libxcomposite =0.4.7 =hb03c661_0
+    - xorg-libxcomposite =0.4.7 =h7cc23a3_1
     - xorg-libxcursor =1.2.3 =h7cc23a3_1
     - xorg-libxdamage =1.1.6 =hb9d3cd8_0
     - xorg-libxdmcp =1.1.5 =h7cc23a3_2

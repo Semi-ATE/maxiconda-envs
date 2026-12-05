@@ -112,7 +112,7 @@ requirements:
     - debugpy =1.8.21 =py310h2dc56eb_1
     - decorator =5.3.1 =pyhd8ed1ab_0
     - defusedxml =0.7.1 =pyhd8ed1ab_0
-    - double-conversion =3.4.0 =hecca717_0
+    - double-conversion =3.4.0 =hd2095e1_1
     - et_xmlfile =2.0.0 =pyhd8ed1ab_1
     - exceptiongroup =1.3.1 =pyhd8ed1ab_0
     - executing =2.2.1 =pyhd8ed1ab_0
@@ -174,7 +174,7 @@ requirements:
     - kernel-headers_linux-64 =6.12.0 =he073ed8_6
     - keyutils =1.6.3 =h7cc23a3_1
     - kiwisolver =1.5.1 =py310he417ec5_0
-    - krb5 =1.22.2 =hbc21106_2
+    - krb5 =1.22.3 =hcdfc7bb_1
     - lame =4.0 =h770b6ad_1
     - lark =1.3.1 =pyhd8ed1ab_0
     - lcms2 =2.20 =h9073bf1_0
@@ -192,7 +192,7 @@ requirements:
     - libcups =2.3.3 =h7a8fb5f_6
     - libcurl =8.23.0 =ha042cf0_0
     - libdeflate =1.26 =h351257e_0
-    - libdrm =2.4.129 =h7cc23a3_0
+    - libdrm =2.4.134 =h7cc23a3_0
     - libedit =3.1.20260512 =pl5321h373387f_0
     - libegl =1.7.0 =ha4b6fd6_5
     - libegl-devel =1.7.0 =ha4b6fd6_5
@@ -222,7 +222,7 @@ requirements:
     - liblapack =3.11.0 =12_h47877c9_openblas
     - libllvm22 =22.1.8 =h474f4eb_3
     - libllvm23 =23.1.6 =h474f4eb_0
-    - liblzma =5.8.3 =hb03c661_1
+    - liblzma =5.8.5 =h7cc23a3_0
     - libnghttp2 =1.71.0 =hc5e5977_0
     - libnsl =2.0.1 =hb9d3cd8_1
     - libntlm =1.8 =hebe6cf0_3
@@ -240,7 +240,7 @@ requirements:
     - libsndfile =1.2.2 =hbc6d301_3
     - libsodium =1.0.22 =hebe6cf0_3
     - libsqlite =3.54.1 =h13e7031_0
-    - libssh2 =1.11.1 =h6154650_2
+    - libssh2 =1.11.1 =h1814cea_3
     - libstdcxx =16.2.0 =h934c35e_7
     - libstdcxx-devel_linux-64 =16.2.0 =h86e191b_107
     - libsystemd0 =262.2 =h26e0ef7_2
@@ -453,7 +453,7 @@ requirements:
     - r-rbokeh =0.5.2 =r45hc72bb7e_5
     - r-rcolorbrewer =1.1_3 =r45h785f33e_4
     - r-rcpp =1.1.2 =r45h3697838_0
-    - r-rcppeigen =0.3.4.0.2 =r45h3704496_1
+    - r-rcppeigen =0.5.0.1_1 =r45h1fcd065_0
     - r-readr =2.2.0 =r45h3697838_0
     - r-readxl =1.6.0 =r45h305bd6a_0
     - r-recipes =1.4.0 =r45hacb3a79_0
@@ -564,7 +564,7 @@ requirements:
     - xorg-libsm =1.2.6 =h0d788c3_1
     - xorg-libx11 =1.8.14 =hb83e432_0
     - xorg-libxau =1.0.12 =h7cc23a3_2
-    - xorg-libxcomposite =0.4.7 =hb03c661_0
+    - xorg-libxcomposite =0.4.7 =h7cc23a3_1
     - xorg-libxcursor =1.2.3 =h7cc23a3_1
     - xorg-libxdamage =1.1.6 =hb9d3cd8_0
     - xorg-libxdmcp =1.1.5 =h7cc23a3_2

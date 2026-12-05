@@ -135,8 +135,8 @@ requirements:
     - liblapack =3.9.0 =20_osx64_openblas
     - libllvm17 =17.0.6 =hbedff68_1
     - libllvm21 =21.1.0 =h9b4ebcc_0
-    - liblzma =5.8.3 =hbb4bfdb_1
-    - liblzma-devel =5.8.3 =hbb4bfdb_1
+    - liblzma =5.8.5 =ha1762fc_0
+    - liblzma-devel =5.8.5 =ha1762fc_0
     - libnetcdf =4.9.2 =nompi_hf3c7182_116
     - libnghttp2 =1.71.0 =h180c657_0
     - libogg =1.3.5 =he3325bb_1
@@ -147,7 +147,7 @@ requirements:
     - librdkit =2024.03.5 =hbc19afa_3
     - libsodium =1.0.18 =hbcb3906_1
     - libsqlite =3.53.4 =ha5db789_102
-    - libssh2 =1.11.1 =hd53bb72_2
+    - libssh2 =1.11.1 =h9ff038e_3
     - libtiff =4.7.2 =h293186d_2
     - libvorbis =1.3.7 =ha059160_2
     - libwebp-base =1.6.0 =hb276fe9_1
@@ -240,9 +240,9 @@ requirements:
     - wurlitzer =3.1.1 =pyhd8ed1ab_0
     - xorg-libxau =1.0.12 =hd115831_2
     - xorg-libxdmcp =1.1.5 =hd115831_2
-    - xz =5.8.3 =h6a5a847_1
-    - xz-gpl-tools =5.8.3 =h6a5a847_1
-    - xz-tools =5.8.3 =hbb4bfdb_1
+    - xz =5.8.5 =h309ae90_0
+    - xz-gpl-tools =5.8.5 =h309ae90_0
+    - xz-tools =5.8.5 =ha1762fc_0
     - zeromq =4.3.5 =hde137ed_4
     - zipp =3.21.0 =pyhd8ed1ab_0
     - zlib =1.3.2 =ha1762fc_4

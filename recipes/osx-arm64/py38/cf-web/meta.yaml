@@ -89,7 +89,7 @@ requirements:
     - jedi =0.19.1 =pyhd8ed1ab_0
     - jupyter_client =8.6.3 =pyhd8ed1ab_0
     - jupyter_core =5.8.1 =pyh31011fe_0
-    - krb5 =1.22.2 =h34f8a20_2
+    - krb5 =1.22.3 =hb6bde72_1
     - libclang-cpp18.1 =18.1.8 =default_hf3020a7_18
     - libclang-cpp23.1 =23.1.7 =default_h4132f09_0
     - libclang13 =23.1.7 =default_h920a4c1_0
@@ -108,8 +108,8 @@ requirements:
     - libjpeg-turbo =3.2.1 =hb001647_0
     - libllvm18 =18.1.8 =default_hc87a70f_13
     - libllvm23 =23.1.7 =hf2e99a3_0
-    - liblzma =5.8.3 =h8088a28_1
-    - liblzma-devel =5.8.3 =h8088a28_1
+    - liblzma =5.8.5 =hd9a3630_0
+    - liblzma-devel =5.8.5 =hd9a3630_0
     - libntlm =1.8 =h602ebc4_3
     - libogg =1.3.5 =h48c0fde_1
     - libopus =1.6.1 =h74c22ad_1
@@ -179,9 +179,9 @@ requirements:
     - wcwidth =0.2.13 =pyhd8ed1ab_0
     - wheel =0.45.1 =pyhd8ed1ab_0
     - wurlitzer =3.1.1 =pyhd8ed1ab_0
-    - xz =5.8.3 =hd0f0c4f_1
-    - xz-gpl-tools =5.8.3 =hd0f0c4f_1
-    - xz-tools =5.8.3 =h8088a28_1
+    - xz =5.8.5 =h4bbe967_0
+    - xz-gpl-tools =5.8.5 =h4bbe967_0
+    - xz-tools =5.8.5 =hd9a3630_0
     - yaml =0.2.7 =h4c53d1a_0
     - zeromq =4.3.5 =hebf3989_1
     - zipp =3.21.0 =pyhd8ed1ab_0

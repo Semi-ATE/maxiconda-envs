@@ -158,7 +158,7 @@ requirements:
     - libclang13 =21.1.0 =default_h746c552_1
     - libcups =2.3.3 =hb8b1518_5
     - libdeflate =1.26 =h351257e_0
-    - libdrm =2.4.129 =h7cc23a3_0
+    - libdrm =2.4.134 =h7cc23a3_0
     - libedit =3.1.20260512 =pl5321h373387f_0
     - libegl =1.7.0 =ha4b6fd6_5
     - libevent =2.1.12 =h5348a74_2
@@ -182,7 +182,7 @@ requirements:
     - liblapack =3.11.0 =12_h47877c9_openblas
     - libllvm20 =20.1.8 =hecd9e04_0
     - libllvm21 =21.1.0 =hecd9e04_0
-    - liblzma =5.8.3 =hb03c661_1
+    - liblzma =5.8.5 =h7cc23a3_0
     - libnsl =2.0.1 =hb9d3cd8_1
     - libntlm =1.8 =hebe6cf0_3
     - libogg =1.3.5 =hd0c01bc_1
@@ -266,7 +266,7 @@ requirements:
     - pycparser =2.22 =pyh29332c3_1
     - pydocstyle =6.3.0 =pyhd8ed1ab_1
     - pyflakes =3.2.0 =pyhd8ed1ab_1
-    - pygithub =2.10.0 =pyhd8ed1ab_0
+    - pygithub =2.11.0 =pyhd8ed1ab_0
     - pygments =2.19.2 =pyhd8ed1ab_0
     - pyjwt =2.10.1 =pyhd8ed1ab_0
     - pylint =3.3.8 =pyhe01879c_0
@@ -366,7 +366,7 @@ requirements:
     - xorg-libsm =1.2.6 =h0d788c3_1
     - xorg-libx11 =1.8.14 =hb83e432_0
     - xorg-libxau =1.0.12 =h7cc23a3_2
-    - xorg-libxcomposite =0.4.7 =hb03c661_0
+    - xorg-libxcomposite =0.4.7 =h7cc23a3_1
     - xorg-libxcursor =1.2.3 =h7cc23a3_1
     - xorg-libxdamage =1.1.6 =hb9d3cd8_0
     - xorg-libxdmcp =1.1.5 =h7cc23a3_2

@@ -188,7 +188,7 @@ requirements:
     - libcups =2.3.3 =h5cdc715_5
     - libcurl =8.18.0 =h7bfdcfb_0
     - libdeflate =1.25 =hfa851ae_1
-    - libdrm =2.4.129 =h5bc82ec_0
+    - libdrm =2.4.134 =h5bc82ec_0
     - libedit =3.1.20260512 =pl5321hc48eb74_0
     - libegl =1.7.0 =hd24410f_5
     - libev =4.33 =h80f16a2_3
@@ -215,7 +215,7 @@ requirements:
     - libllvm14 =14.0.6 =h966f666_4
     - libllvm20 =20.1.8 =h2b567e5_0
     - libllvm21 =21.1.0 =h2b567e5_0
-    - liblzma =5.8.3 =he30d5cf_1
+    - liblzma =5.8.5 =h5bc82ec_0
     - libnghttp2 =1.71.0 =h0d23a54_0
     - libnsl =2.0.1 =h86ecc28_1
     - libntlm =1.8 =h29ee22c_3
@@ -230,7 +230,7 @@ requirements:
     - libsndfile =1.2.2 =h7354dbf_3
     - libsodium =1.0.20 =h68df207_0
     - libsqlite =3.53.4 =hd26f1b6_102
-    - libssh2 =1.11.1 =h7572e3e_2
+    - libssh2 =1.11.1 =h82fc6c2_3
     - libstdcxx =16.2.0 =hef695bb_7
     - libstdcxx-devel_linux-aarch64 =16.2.0 =h082e5f6_107
     - libstdcxx-ng =16.2.0 =hdbbeba8_7
@@ -441,7 +441,7 @@ requirements:
     - r-rbokeh =0.5.2 =r45hc72bb7e_5
     - r-rcolorbrewer =1.1_3 =r45h785f33e_4
     - r-rcpp =1.1.2 =r45h08b74da_0
-    - r-rcppeigen =0.3.4.0.2 =r45h9e3ff46_1
+    - r-rcppeigen =0.5.0.1_1 =r45h4f966d8_0
     - r-readr =2.2.0 =r45h08b74da_0
     - r-readxl =1.6.0 =r45h418de00_0
     - r-recipes =1.4.0 =r45hacb3a79_0
@@ -553,7 +553,7 @@ requirements:
     - xorg-libsm =1.2.6 =hf23e593_1
     - xorg-libx11 =1.8.14 =h3f04742_0
     - xorg-libxau =1.0.12 =h5bc82ec_2
-    - xorg-libxcomposite =0.4.7 =he30d5cf_0
+    - xorg-libxcomposite =0.4.7 =h5bc82ec_1
     - xorg-libxcursor =1.2.3 =h5bc82ec_1
     - xorg-libxdamage =1.1.6 =h86ecc28_0
     - xorg-libxdmcp =1.1.5 =h5bc82ec_2

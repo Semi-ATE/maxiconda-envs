@@ -31,7 +31,7 @@ requirements:
     - bitarray =3.12.5 =py312ha4286a6_0
     - cython =3.3.2 =py312hc539577_0
     - grayskull =3.2.0 =pyhc364b38_0
-    - hypothesis =6.170.27 =py311he52214c_0
+    - hypothesis =6.170.28 =py311he52214c_1
     - ipython =9.19.1 =pyh53cf698_0
     - jinja2 =3.1.6 =pyhcf101f3_1
     - matplotlib =3.11.2 =py312had31f23_1
@@ -50,10 +50,10 @@ requirements:
     - qtawesome =1.4.2 =pyh9208f05_0
     - r-base =4.5.3 =hfad4568_5
     - r-essentials =4.5 =r45hd8ed1ab_2006
-    - regex =2026.12.2 =py312ha4286a6_0
+    - regex =2026.12.2 =py312ha4286a6_1
     - requests =2.34.2 =pyhcf101f3_0
     - rust =1.100.1 =hc01b052_0
-    - scipy =1.18.1 =py312hbbb90ee_4
+    - scipy =1.18.1 =py312hc0b671c_5
     - semi-ate-stdf =0.1.28 =pyhd8ed1ab_1
     - spyder-kernels =3.1.7 =unix_pyh707e725_0
     - sqlalchemy =2.1.9 =py312h8be31a5_0
@@ -62,7 +62,7 @@ requirements:
     - tqdm =4.70.1 =pyhfa0c392_0
     - transitions =0.9.3 =pyhe01879c_0
     - xlsxwriter =3.2.9 =pyhd8ed1ab_0
-    - xmltodict =1.0.5 =pyh5ded981_0
+    - xmltodict =1.0.6 =pyh5ded981_0
 
     # 529 secondary packages :
     - _openmp_mutex =4.5 =8_kmp_llvm
@@ -176,11 +176,11 @@ requirements:
     - httpx2 =2.12.0 =pyhe5d96d1_1
     - hyperframe =6.1.0 =pyhd8ed1ab_0
     - icu =78.3 =py313hbf1d544_2
-    - idna =3.20 =pyh5ded981_0
+    - idna =3.21 =pyh5ded981_0
     - importlib-metadata =10.0.0 =pyh5ded981_0
     - iniconfig =2.3.1 =pyhd8ed1ab_0
     - ipykernel =6.31.0 =pyh5552912_0
-    - ipython_pygments_lexers =1.1.1 =pyh5ded981_1
+    - ipython_pygments_lexers =1.2.0 =pyh5ded981_0
     - isoduration =20.11.0 =pyhd8ed1ab_1
     - jedi =0.20.1 =pyh5ded981_0
     - json5 =0.17.3 =pyhd8ed1ab_0
@@ -199,7 +199,7 @@ requirements:
     - jupyterlab_pygments =0.3.0 =pyhd8ed1ab_2
     - jupyterlab_server =2.28.1 =pyh5ded981_0
     - kiwisolver =1.5.1 =py312h4d1dcc2_5
-    - krb5 =1.22.2 =h69064fd_2
+    - krb5 =1.22.3 =h572baa9_1
     - lark =1.3.1 =pyhd8ed1ab_0
     - lcms2 =2.20 =h4e6bd4b_0
     - ld64 =956.6 =llvm23_1_h0b736ef_7
@@ -242,7 +242,7 @@ requirements:
     - liblapack =3.11.0 =12_h859234e_openblas
     - libllvm18 =18.1.8 =default_h9399c5b_12
     - libllvm23 =23.1.6 =hd11396f_0
-    - liblzma =5.8.3 =hbb4bfdb_1
+    - liblzma =5.8.5 =ha1762fc_0
     - libmamba =2.10.0 =py312h050b6f0_3
     - libmamba-spdlog =2.10.0 =hfa81247_3
     - libmambapy =2.10.0 =py312ha245239_3
@@ -263,7 +263,7 @@ requirements:
     - libsodium =1.0.22 =had63097_3
     - libsolv =0.7.41 =hf65eb98_0
     - libsqlite =3.54.1 =h59ff3a2_0
-    - libssh2 =1.11.1 =hd53bb72_2
+    - libssh2 =1.11.1 =h9ff038e_3
     - libtiff =4.7.2 =h293186d_2
     - libuv =1.52.1 =ha3d0635_1
     - libvorbis =1.3.7 =ha059160_2
@@ -296,7 +296,7 @@ requirements:
     - ncurses =6.6 =hcc0dc9a_1
     - nest-asyncio =1.6.0 =pyhd8ed1ab_1
     - nlohmann_json-abi =3.12.0 =h0f90c79_2
-    - notebook =7.6.5 =pyh5ded981_0
+    - notebook =7.6.6 =pyh5ded981_0
     - notebook-shim =0.2.4 =pyhd8ed1ab_1
     - nspr =4.41 =h71d1bf3_0
     - nss =3.118 =h2b2a826_0
@@ -478,7 +478,7 @@ requirements:
     - r-rbokeh =0.5.2 =r45hc72bb7e_5
     - r-rcolorbrewer =1.1_3 =r45h785f33e_4
     - r-rcpp =1.1.2 =r45h384437d_0
-    - r-rcppeigen =0.3.4.0.2 =r45hefbd7a6_1
+    - r-rcppeigen =0.5.0.1_1 =r45h0a10dd3_0
     - r-readr =2.2.0 =r45h384437d_0
     - r-readxl =1.6.0 =r45h16f1587_0
     - r-recipes =1.4.0 =r45hacb3a79_0
@@ -579,7 +579,7 @@ requirements:
     - unicodedata2 =18.0.0 =py312h4556137_2
     - uri-template =1.3.0 =pyhd8ed1ab_1
     - urllib3 =2.8.0 =pyh5ded981_1
-    - wcwidth =0.9.5 =py311h888ea4b_0
+    - wcwidth =0.9.6 =py311h7c486d0_0
     - webcolors =25.10.0 =pyhd8ed1ab_0
     - webencodings =0.6.1 =pyh5ded981_0
     - websocket-client =1.9.2 =pyh5ded981_1
