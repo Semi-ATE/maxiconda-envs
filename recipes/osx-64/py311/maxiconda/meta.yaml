@@ -31,7 +31,7 @@ requirements:
     - bitarray =3.12.5 =py311hb59c024_0
     - cython =3.3.2 =py311h2d11b42_0
     - grayskull =3.2.0 =pyhc364b38_0
-    - hypothesis =6.170.28 =py311he52214c_1
+    - hypothesis =6.170.29 =py311he52214c_0
     - ipython =9.19.1 =pyh53cf698_0
     - jinja2 =3.1.6 =pyhcf101f3_1
     - matplotlib =3.11.2 =py311h9895961_1
@@ -39,7 +39,7 @@ requirements:
     - numpy =2.4.6 =py311h2c4eb96_0
     - openpyxl =3.1.5 =py311h2d8a97e_5
     - paho-mqtt =2.2.0 =pyh5ded981_0
-    - pandas =3.1.2 =np2py311hfbb79ef_0
+    - pandas =3.1.2 =np2py311hfbb79ef_1
     - psutil =7.2.2 =py311hb970d6d_4
     - pydantic =2.14.4 =pyh5ded981_0
     - pyqt =5.15.11 =py311he03e2d5_2
@@ -56,7 +56,7 @@ requirements:
     - scipy =1.17.1 =py311h556693a_1
     - semi-ate-stdf =0.1.28 =pyhd8ed1ab_1
     - spyder-kernels =3.1.7 =unix_pyh707e725_0
-    - sqlalchemy =2.1.9 =py311hb970d6d_0
+    - sqlalchemy =2.1.10 =py311hb59c024_0
     - sqlite =3.54.1 =h8da94e6_0
     - sympy =1.14.0 =pyh2585a3b_106
     - tqdm =4.70.1 =pyhfa0c392_0
@@ -397,7 +397,7 @@ requirements:
     - r-foreign =0.8_91 =r45hdab4d57_0
     - r-formatr =1.14 =r45hc72bb7e_3
     - r-fs =2.1.0 =r45h384437d_0
-    - r-future =1.82.0 =r45hacb3a79_0
+    - r-future =1.83.0 =r45hacb3a79_0
     - r-future.apply =1.21.0 =r45hacb3a79_0
     - r-gargle =1.7.0 =r45h9cad52b_0
     - r-generics =0.1.4 =r45hc72bb7e_1
@@ -493,7 +493,7 @@ requirements:
     - r-rpart =4.1.27 =r45h8eed41d_0
     - r-rstudioapi =0.19.0 =r45hc72bb7e_0
     - r-rvest =1.0.5 =r45hc72bb7e_1
-    - r-s7 =1.0.0 =r45hf469658_0
+    - r-s7 =1.0.1 =r45h76f48c0_0
     - r-sass =0.5.0 =r45hbd51730_0
     - r-scales =1.4.0 =r45hc72bb7e_1
     - r-selectr =0.6_0 =r45hc72bb7e_0
