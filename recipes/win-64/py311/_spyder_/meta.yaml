@@ -36,7 +36,7 @@ requirements:
     - spyder =6.1.9 =hd8ed1ab_0
     - sympy =1.14.0 =pyh04b8f61_6
 
-    # 286 secondary packages :
+    # 283 secondary packages :
     - _python_abi3_support =1.0 =hd8ed1ab_3
     - aiohappyeyeballs =2.7.1 =pyhd8ed1ab_0
     - aiohttp =3.14.5 =py311h5b24874_1
@@ -102,8 +102,8 @@ requirements:
     - glib =2.90.2 =h1b50a59_0
     - glib-tools =2.90.2 =h56b7753_0
     - graphite2 =1.3.15 =h5112557_1
-    - gst-plugins-base =1.26.11 =h88486b4_0
-    - gstreamer =1.26.11 =hae9036a_0
+    - gst-plugins-base =1.28.9 =hf11521c_3
+    - gstreamer =1.28.9 =hcde33ab_3
     - icu =79.1 =h5112557_0
     - idna =3.21 =pyh5ded981_0
     - imagesize =2.0.1 =pyhd8ed1ab_0
@@ -144,7 +144,6 @@ requirements:
     - libfreetype6 =2.15.0 =h4182333_0
     - libglib =2.90.2 =h7c262e9_0
     - libharfbuzz =15.2.0 =h9acc90c_0
-    - libharfbuzz-devel =15.2.0 =h9acc90c_0
     - libhwloc =2.15.0 =default_hae90fe0_1001
     - libiconv =1.18 =hc1393d2_3
     - libintl =0.22.5 =h5728263_4
@@ -152,9 +151,8 @@ requirements:
     - libjpeg-turbo =3.2.1 =hfd05255_0
     - liblapack =3.11.0 =12_hf9ab0e9_mkl
     - liblzma =5.8.5 =h6590445_0
-    - libogg =1.3.5 =h2466b09_1
+    - libogg =1.3.5 =h7a3f0e1_2
     - libpango =1.58.2 =h02b4fad_3
-    - libpango-devel =1.58.2 =h7637d1b_3
     - libpng =1.6.59 =hdc8cecf_0
     - libpython =3.11.18 =hfb4101e_0_cpython
     - libraqm =0.11.0 =h559be38_1
@@ -162,7 +160,7 @@ requirements:
     - libspatialindex =2.1.0 =h2854ae6_2
     - libsqlite =3.54.1 =hf5d6505_101
     - libtiff =4.7.2 =h6a3b6d3_4
-    - libvorbis =1.3.7 =h5112557_2
+    - libvorbis =1.3.7 =hf8ca554_3
     - libvulkan-loader =1.4.363.0 =h477610d_0
     - libwebp =1.6.0 =h4d5522a_2
     - libwebp-base =1.6.0 =h4d5522a_1
@@ -198,7 +196,6 @@ requirements:
     - packaging =26.4 =pyhc364b38_0
     - pandoc =3.14 =h57928b3_1
     - pandocfilters =1.5.1 =pyh5ded981_0
-    - pango =1.58.2 =h4350c2a_3
     - parso =0.8.7 =pyhcf101f3_0
     - pathspec =1.1.1 =pyhd8ed1ab_0
     - pcre2 =10.49 =h8466c1e_0
@@ -254,7 +251,7 @@ requirements:
     - qdarkstyle =3.2.3 =pyhd8ed1ab_1
     - qhull =2020.2 =h47c9fd8_6
     - qstylizer =0.2.4 =pyhff2d567_0
-    - qt-main =5.15.15 =h4ce2d5e_10
+    - qt-main =5.15.15 =h95c375f_11
     - qt-webengine =5.15.15 =h087ee03_1
     - qt6-main =6.12.1 =pl5321hd7eaefa_2
     - qtawesome =1.4.2 =pyh9208f05_0
