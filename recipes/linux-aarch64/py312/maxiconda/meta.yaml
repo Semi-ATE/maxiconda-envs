@@ -31,7 +31,7 @@ requirements:
     - bitarray =3.12.5 =py312h898233f_0
     - cython =3.3.2 =py312ha0e5879_0
     - grayskull =3.2.0 =pyhc364b38_0
-    - hypothesis =6.170.31 =py311h8ca180e_0
+    - hypothesis =6.170.33 =py311h8ca180e_0
     - ipython =9.19.1 =pyh53cf698_0
     - jinja2 =3.1.6 =pyhcf101f3_1
     - matplotlib =3.11.2 =py312h2f630db_1
@@ -120,7 +120,7 @@ requirements:
     - cpython =3.12.16 =py312hd8ed1ab_0
     - curl =8.23.0 =h86273da_0
     - cycler =0.12.1 =pyhcf101f3_2
-    - cyrus-sasl =2.1.28 =h6598af7_1
+    - cyrus-sasl =2.1.28 =h0a7a9b6_2
     - dbus =1.16.2 =h5208175_2
     - debugpy =1.8.22 =py312ha0853ce_1
     - defusedxml =0.7.1 =pyhd8ed1ab_0
@@ -194,7 +194,7 @@ requirements:
     - keyutils =1.6.3 =h5bc82ec_1
     - kiwisolver =1.5.1 =py312he33898b_5
     - krb5 =1.22.3 =h21943a6_1
-    - lame =4.0 =h7ce06ba_1
+    - lame =4.0 =h060b6c9_2
     - lark =1.3.1 =pyhd8ed1ab_0
     - lcms2 =2.20 =h137c43b_0
     - ld_impl_linux-aarch64 =2.46.1 =default_h1979696_103
@@ -219,7 +219,7 @@ requirements:
     - libevent =2.1.12 =h5c01fa6_2
     - libexpat =2.11.0 =h4154aff_0
     - libffi =3.7.0 =hdaad0be_1
-    - libflac =1.5.0 =he9c94f4_1
+    - libflac =1.5.0 =hcae7ad3_2
     - libfreetype =2.15.0 =h8af1aa0_0
     - libfreetype6 =2.15.0 =h9cc7050_0
     - libgcc =16.2.0 =h205dda4_7
@@ -256,12 +256,12 @@ requirements:
     - libpango-devel =1.58.2 =h12dfbc4_3
     - libpciaccess =0.19 =he30d5cf_1
     - libpng =1.6.59 =hf9b7768_0
-    - libpq =19.0 =h02c44a7_4
+    - libpq =19.0 =h02c44a7_5
     - libpsl =0.23.1 =hb8431ed_1
     - libpython =3.12.16 =h3cfa5a6_0_cpython
     - libraqm =0.11.0 =hd2f8911_0
     - libsanitizer =16.2.0 =h73cac2c_7
-    - libsndfile =1.2.2 =h7354dbf_3
+    - libsndfile =1.2.2 =h8c5b0c2_4
     - libsodium =1.0.22 =h29ee22c_3
     - libsolv =0.7.41 =h6e0bd25_0
     - libsqlite =3.54.1 =h399dd60_0
@@ -293,7 +293,7 @@ requirements:
     - mistune =3.4.0 =pyh5ded981_0
     - mpc =1.4.1 =ha78d887_0
     - mpfr =4.2.2 =h4b21e80_1
-    - mpg123 =1.33.7 =h922aec4_1
+    - mpg123 =1.34.1 =h922aec4_0
     - mpmath =1.4.1 =pyhd8ed1ab_0
     - msgpack-python =1.2.4 =py312he33898b_1
     - multidict =7.2.1 =py312h363f31d_1
@@ -309,7 +309,7 @@ requirements:
     - nspr =4.41 =habf7c3c_0
     - nss =3.118 =h544fa81_0
     - openjpeg =2.5.4 =h504851f_2
-    - openldap =2.7.2 =h095d8e5_0
+    - openldap =2.7.2 =h095d8e5_1
     - openssl =3.6.5 =he6ad1d5_0
     - overrides =7.7.0 =pyhd8ed1ab_1
     - packaging =26.4 =pyhc364b38_0
@@ -381,10 +381,10 @@ requirements:
     - r-cluster =2.1.8.3 =r45h6df9e4a_0
     - r-codetools =0.2_20 =r45hc72bb7e_2
     - r-colorspace =2.1_3 =r45h0557e7b_0
-    - r-commonmark =2.0.0 =r45h0557e7b_1
+    - r-commonmark =2.0.0 =r45hc4d5023_2
     - r-conflicted =1.2.1 =r45h9cad52b_0
     - r-cpp11 =0.5.5 =r45h785f33e_0
-    - r-crayon =1.5.3 =r45hc72bb7e_2
+    - r-crayon =1.5.3 =r45hacb3a79_3
     - r-crul =1.6.0 =r45hc72bb7e_1
     - r-curl =8.2.0 =r45hffc542a_0
     - r-data.table =1.18.6.1 =r45h8e6e20a_0
@@ -466,7 +466,7 @@ requirements:
     - r-parallelly =1.50.0 =r45hc4d5023_0
     - r-pbdzmq =0.3_14 =r45he63f4dc_1
     - r-pillar =1.11.1 =r45hc72bb7e_0
-    - r-pkgconfig =2.0.3 =r45hc72bb7e_5
+    - r-pkgconfig =2.0.3 =r45hacb3a79_6
     - r-plyr =1.8.9 =r45h08b74da_3
     - r-prettyunits =1.2.0 =r45hc72bb7e_2
     - r-proc =1.19.1 =r45h778f551_0
@@ -534,7 +534,7 @@ requirements:
     - r-vctrs =0.7.3 =r45h08b74da_0
     - r-viridislite =0.4.3 =r45hc72bb7e_0
     - r-vroom =1.7.1 =r45h08b74da_0
-    - r-withr =3.0.3 =r45hc72bb7e_0
+    - r-withr =3.0.3 =r45hacb3a79_1
     - r-xfun =0.61 =r45hc4d5023_1
     - r-xml2 =1.6.0 =r45h15e677e_0
     - r-xtable =1.8_8 =r45hc72bb7e_0

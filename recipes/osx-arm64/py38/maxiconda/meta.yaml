@@ -119,7 +119,7 @@ requirements:
     - cpython =3.8.20 =py38hd8ed1ab_2
     - curl =8.23.0 =h6651222_0
     - cycler =0.12.1 =pyhd8ed1ab_0
-    - cyrus-sasl =2.1.28 =hb961e35_1
+    - cyrus-sasl =2.1.28 =hb2a9533_2
     - debugpy =1.8.5 =py38h11842c7_0
     - decorator =5.1.1 =pyhd8ed1ab_0
     - defusedxml =0.7.1 =pyhd8ed1ab_0
@@ -233,7 +233,7 @@ requirements:
     - libpango =1.58.2 =hc2ac4f2_3
     - libpango-devel =1.58.2 =haa2d88b_3
     - libpng =1.6.59 =hf5e6511_0
-    - libpq =19.0 =h86f31d6_4
+    - libpq =19.0 =h86f31d6_5
     - libpsl =0.23.1 =hdb0c161_1
     - libsigtool =0.1.3 =h98dc951_1
     - libsodium =1.0.18 =h27ca646_1
@@ -271,7 +271,7 @@ requirements:
     - nspr =4.41 =hfdc29e8_0
     - nss =3.118 =h1c710a3_0
     - openjpeg =2.5.4 =h4d1e80c_2
-    - openldap =2.7.2 =hdd0405a_0
+    - openldap =2.7.2 =h382fa73_1
     - openssl =3.6.5 =h55eecbc_0
     - overrides =7.7.0 =pyhd8ed1ab_0
     - packaging =26.2 =pyhc364b38_0
@@ -336,10 +336,10 @@ requirements:
     - r-cluster =2.1.8.3 =r45hae7ecd7_0
     - r-codetools =0.2_20 =r45hc72bb7e_2
     - r-colorspace =2.1_3 =r45hbe92478_0
-    - r-commonmark =2.0.0 =r45h6168396_1
+    - r-commonmark =2.0.0 =r45h46c9dfe_2
     - r-conflicted =1.2.1 =r45h9cad52b_0
     - r-cpp11 =0.5.5 =r45h785f33e_0
-    - r-crayon =1.5.3 =r45hc72bb7e_2
+    - r-crayon =1.5.3 =r45hacb3a79_3
     - r-crul =1.6.0 =r45hc72bb7e_1
     - r-curl =8.2.0 =r45h6775000_0
     - r-data.table =1.18.6.1 =r45hadbbe95_0
@@ -421,7 +421,7 @@ requirements:
     - r-parallelly =1.50.0 =r45hb5b23e3_0
     - r-pbdzmq =0.3_14 =r45h350048c_1
     - r-pillar =1.11.1 =r45hc72bb7e_0
-    - r-pkgconfig =2.0.3 =r45hc72bb7e_5
+    - r-pkgconfig =2.0.3 =r45hacb3a79_6
     - r-plyr =1.8.9 =r45hc1cd577_3
     - r-prettyunits =1.2.0 =r45hc72bb7e_2
     - r-proc =1.19.1 =r45hc1ec562_0
@@ -489,7 +489,7 @@ requirements:
     - r-vctrs =0.7.3 =r45h1380947_0
     - r-viridislite =0.4.3 =r45hc72bb7e_0
     - r-vroom =1.7.1 =r45h1380947_0
-    - r-withr =3.0.3 =r45hc72bb7e_0
+    - r-withr =3.0.3 =r45hacb3a79_1
     - r-xfun =0.61 =r45hb5b23e3_1
     - r-xml2 =1.6.0 =r45habafc95_0
     - r-xtable =1.8_8 =r45hc72bb7e_0

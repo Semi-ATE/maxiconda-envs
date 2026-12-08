@@ -72,7 +72,7 @@ requirements:
     - cpython =3.8.20 =py38hd8ed1ab_2
     - cryptography =43.0.0 =py38hf793753_0
     - cycler =0.12.1 =pyhd8ed1ab_0
-    - cyrus-sasl =2.1.28 =hac629b4_1
+    - cyrus-sasl =2.1.28 =h33492a9_2
     - dbus =1.16.2 =he8c428d_2
     - debugpy =1.8.5 =py38h6d02427_0
     - decorator =5.1.1 =pyhd8ed1ab_0
@@ -134,7 +134,7 @@ requirements:
     - keyutils =1.6.3 =h7cc23a3_1
     - kiwisolver =1.4.5 =py38h7f3f72f_1
     - krb5 =1.22.3 =hcdfc7bb_1
-    - lame =4.0 =h770b6ad_1
+    - lame =4.0 =h8e310b3_2
     - lazy-object-proxy =1.10.0 =py38h01eb140_0
     - lcms2 =2.20 =h9073bf1_0
     - ld_impl_linux-64 =2.46.1 =default_hbd61a6d_103
@@ -156,7 +156,7 @@ requirements:
     - libevent =2.1.12 =h5348a74_2
     - libexpat =2.11.0 =hd2095e1_0
     - libffi =3.7.0 =h81df57d_1
-    - libflac =1.5.0 =he200343_1
+    - libflac =1.5.0 =h83007cd_2
     - libfreetype =2.15.0 =ha770c72_0
     - libfreetype6 =2.15.0 =h5e6c136_0
     - libgcc =16.2.0 =ha9f2e26_7
@@ -188,7 +188,7 @@ requirements:
     - libpciaccess =0.19 =hb03c661_1
     - libpng =1.6.59 =h922cc85_0
     - libpq =18.7 =h3883810_2
-    - libsndfile =1.2.2 =hbc6d301_3
+    - libsndfile =1.2.2 =ha73b389_4
     - libsodium =1.0.18 =h36c2ea0_1
     - libspatialindex =2.0.0 =he02047a_0
     - libsqlite =3.54.1 =h13e7031_0
@@ -217,7 +217,7 @@ requirements:
     - more-itertools =10.5.0 =pyhd8ed1ab_0
     - mpc =1.4.1 =ha2cb11d_0
     - mpfr =4.2.2 =ha2cb11d_1
-    - mpg123 =1.33.7 =h877a99e_1
+    - mpg123 =1.34.1 =h877a99e_0
     - mpmath =1.3.0 =pyhd8ed1ab_0
     - munkres =1.1.4 =pyh9f0ad1d_0
     - mypy_extensions =1.0.0 =pyha770c72_0
@@ -232,7 +232,7 @@ requirements:
     - nss =3.118 =h445c969_0
     - numpydoc =1.7.0 =pyhd8ed1ab_3
     - openjpeg =2.5.4 =heb1ab33_2
-    - openldap =2.7.2 =hbc21106_0
+    - openldap =2.7.2 =hbc21106_1
     - openssl =3.6.5 =h781a0a9_0
     - packaging =26.2 =pyhc364b38_0
     - pandoc =3.14 =ha770c72_1

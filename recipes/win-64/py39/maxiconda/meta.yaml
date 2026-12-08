@@ -57,7 +57,7 @@ requirements:
     - semi-ate-stdf =0.1.28 =pyhd8ed1ab_1
     - spyder-kernels =3.1.7 =win_pyh7428d3b_0
     - sqlalchemy =2.0.43 =py39h0802e32_0
-    - sqlite =3.54.1 =hdb435a2_101
+    - sqlite =3.55.0 =h9c079cd_100
     - sympy =1.14.0 =pyh04b8f61_5
     - tqdm =4.67.1 =pyhd8ed1ab_1
     - transitions =0.9.3 =pyhe01879c_0
@@ -202,7 +202,7 @@ requirements:
     - libpango-devel =1.58.2 =h7637d1b_3
     - libpng =1.6.59 =hdc8cecf_0
     - libsodium =1.0.20 =hc70643c_0
-    - libsqlite =3.54.1 =hf5d6505_101
+    - libsqlite =3.55.0 =h6990d8e_100
     - libssh2 =1.11.1 =h7d29b90_3
     - libstdcxx =16.2.0 =hae5796f_7
     - libstdcxx-devel_win-64 =16.2.0 =h230208c_107
@@ -305,10 +305,10 @@ requirements:
     - r-cluster =2.1.8.3 =r45h814e693_0
     - r-codetools =0.2_20 =r45hc72bb7e_2
     - r-colorspace =2.1_3 =r45heceb674_0
-    - r-commonmark =2.0.0 =r45heceb674_1
+    - r-commonmark =2.0.0 =r45ha31549c_2
     - r-conflicted =1.2.1 =r45h9cad52b_0
     - r-cpp11 =0.5.5 =r45h785f33e_0
-    - r-crayon =1.5.3 =r45hc72bb7e_2
+    - r-crayon =1.5.3 =r45hacb3a79_3
     - r-crul =1.6.0 =r45hc72bb7e_1
     - r-curl =7.0.0 =r45h2d9cb95_1
     - r-data.table =1.18.6.1 =r45h5c0a047_0
@@ -390,7 +390,7 @@ requirements:
     - r-parallelly =1.50.0 =r45ha31549c_0
     - r-pbdzmq =0.3_14 =r45h27c3720_1
     - r-pillar =1.11.1 =r45hc72bb7e_0
-    - r-pkgconfig =2.0.3 =r45hc72bb7e_5
+    - r-pkgconfig =2.0.3 =r45hacb3a79_6
     - r-plyr =1.8.9 =r45hd8a2815_3
     - r-prettyunits =1.2.0 =r45hc72bb7e_2
     - r-proc =1.19.1 =r45hfd789f3_0
@@ -458,7 +458,7 @@ requirements:
     - r-vctrs =0.7.3 =r45hd8a2815_0
     - r-viridislite =0.4.3 =r45hc72bb7e_0
     - r-vroom =1.7.1 =r45hd8a2815_0
-    - r-withr =3.0.3 =r45hc72bb7e_0
+    - r-withr =3.0.3 =r45hacb3a79_1
     - r-xfun =0.61 =r45ha31549c_1
     - r-xml2 =1.4.0 =r45hfa75f74_1
     - r-xtable =1.8_8 =r45hc72bb7e_0
@@ -504,10 +504,10 @@ requirements:
     - unicodedata2 =16.0.0 =py39ha55e580_0
     - uri-template =1.3.0 =pyhd8ed1ab_1
     - urllib3 =2.5.0 =pyhd8ed1ab_0
-    - vc =14.5 =h17caf24_45
-    - vc14_runtime =14.52.37029 =hfcedb63_45
-    - vcomp14 =14.52.37029 =h54d7a3b_45
-    - vs2015_runtime =14.52.37029 =h17caf24_45
+    - vc =14.5 =h17caf24_46
+    - vc14_runtime =14.52.37029 =h0e191be_46
+    - vcomp14 =14.52.37029 =h54d7a3b_46
+    - vs2015_runtime =14.52.37029 =h17caf24_46
     - wcwidth =0.2.13 =pyhd8ed1ab_1
     - webcolors =24.11.1 =pyhd8ed1ab_0
     - webencodings =0.5.1 =pyhd8ed1ab_3
