@@ -26,7 +26,7 @@ requirements:
 
     # 10 primary packages :
     - cython =3.3.2 =py311hea2b4a6_0
-    - matplotlib =3.11.2 =py311hce7227b_1
+    - matplotlib =3.11.2 =py311h1ea47a8_2
     - menuinst =2.5.2 =py311h5dfdfe8_4
     - numpy =2.4.6 =py311h65cb7f3_0
     - pandas =3.1.2 =np2py311hc58f203_1
@@ -61,7 +61,7 @@ requirements:
     - brotli-bin =1.2.1 =hd477307_1
     - bzip2 =1.0.8 =h0ad9c76_10
     - ca-certificates =2026.11.20 =h4c7d964_0
-    - cairo =1.18.6 =h26ed7c7_2
+    - cairo =1.18.6 =h3b62391_3
     - cattrs =26.2.1 =pyh5ded981_0
     - certifi =2026.11.20 =pyhd8ed1ab_0
     - cffi =2.1.1 =py311h3485c13_4
@@ -118,7 +118,7 @@ requirements:
     - jaraco.classes =3.4.0 =pyhcf101f3_3
     - jaraco.context =6.1.2 =pyhcf101f3_0
     - jaraco.functools =4.6.0 =pyhcf101f3_0
-    - jedi =0.20.1 =pyh5ded981_0
+    - jedi =0.20.2 =pyh5ded981_0
     - jellyfish =1.3.0 =py311h18438d6_1
     - jinja2 =3.1.6 =pyhcf101f3_1
     - jsonschema =4.26.0 =pyhcf101f3_1
@@ -173,7 +173,7 @@ requirements:
     - lsprotocol =2025.0.0 =pyhe01879c_0
     - markdown-it-py =4.3.0 =pyhd8ed1ab_0
     - markupsafe =3.0.4 =py311h5b24874_5
-    - matplotlib-base =3.11.2 =py311h1c8f1aa_1
+    - matplotlib-base =3.11.2 =py311h37e69b4_2
     - matplotlib-inline =0.2.2 =pyh5ded981_1
     - mccabe =0.7.0 =pyhd8ed1ab_1
     - mdurl =0.1.2 =pyhd8ed1ab_1
@@ -196,7 +196,7 @@ requirements:
     - packaging =26.4 =pyhc364b38_0
     - pandoc =3.14 =h57928b3_1
     - pandocfilters =1.5.1 =pyh5ded981_0
-    - parso =0.8.7 =pyhcf101f3_0
+    - parso =0.8.8 =pyh5ded981_0
     - pathspec =1.1.1 =pyhd8ed1ab_0
     - pcre2 =10.49 =h8466c1e_0
     - pexpect =4.9.0 =pyhd8ed1ab_1
@@ -204,7 +204,7 @@ requirements:
     - pillow =13.0.0 =py311h36f029a_1
     - pip =26.3 =pyh8b19718_0
     - pixman =0.46.4 =h5112557_3
-    - platformdirs =4.14.9 =pyh5ded981_0
+    - platformdirs =4.14.10 =pyh5ded981_0
     - pluggy =1.7.0 =pyh5ded981_0
     - ply =3.11 =pyhd8ed1ab_3
     - prompt-toolkit =3.0.53 =pyha770c72_0
@@ -253,7 +253,7 @@ requirements:
     - qstylizer =0.2.4 =pyhff2d567_0
     - qt-main =5.15.15 =h95c375f_11
     - qt-webengine =5.15.15 =h087ee03_1
-    - qt6-main =6.12.1 =pl5321hd7eaefa_2
+    - qt6-main =6.12.1 =pl5321hd7eaefa_5
     - qtawesome =1.4.2 =pyh9208f05_0
     - qtconsole =5.7.2 =pyhd8ed1ab_0
     - qtconsole-base =5.7.2 =pyha770c72_0
@@ -293,13 +293,13 @@ requirements:
     - toml =0.10.2 =pyhcf101f3_3
     - tomli =2.5.0 =pyh5ded981_0
     - tomli-w =1.2.0 =pyhd8ed1ab_0
-    - tomlkit =0.15.2 =pyh5ded981_0
+    - tomlkit =0.15.3 =pyh5ded981_0
     - tornado =6.6.2 =py311hc3834d2_0
     - traitlets =5.16.1 =pyhcf101f3_0
     - typing-extensions =4.16.0 =h69aa097_0
     - typing_extensions =4.16.0 =pyhcf101f3_0
     - tzdata =2026e =h5d301ff_0
-    - ucrt =10.0.26100.0 =h57928b3_0
+    - ucrt =10.0.28000.0 =h57928b3_0
     - ujson =6.1.0 =py311h5dfdfe8_1
     - unicodedata2 =18.0.0 =py311h8beca3f_2
     - urllib3 =2.8.0 =pyh5ded981_1
