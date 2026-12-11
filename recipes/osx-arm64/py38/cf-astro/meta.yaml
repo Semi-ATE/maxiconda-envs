@@ -52,8 +52,8 @@ requirements:
     - glib =2.90.2 =he960a5b_0
     - glib-tools =2.90.2 =hc89946d_0
     - graphite2 =1.3.15 =h784d473_1
-    - gst-plugins-base =1.28.9 =hd8cf626_4
-    - gstreamer =1.28.9 =h354dc12_4
+    - gst-plugins-base =1.28.10 =h574678b_0
+    - gstreamer =1.28.10 =h354dc12_0
     - icu =79.1 =py311h7f96da7_0
     - importlib-metadata =8.5.0 =pyha770c72_0
     - ipykernel =6.29.5 =pyh57ce528_0
@@ -72,7 +72,7 @@ requirements:
     - libfreetype =2.15.0 =hce30654_0
     - libfreetype6 =2.15.0 =h2127bc0_0
     - libglib =2.90.2 =h082bad5_0
-    - libharfbuzz =15.2.0 =h3aa0ed0_0
+    - libharfbuzz =15.2.0 =h8b06bb6_1
     - libiconv =1.18 =he4c29f2_3
     - libintl =1.0 =hae62183_1
     - libintl-devel =1.0 =hae62183_1
@@ -121,7 +121,7 @@ requirements:
     - pyxdg =0.28 =pyhd8ed1ab_0
     - pyzmq =26.2.0 =py38h7e0d939_0
     - qt-main =5.15.15 =h790ebfd_11
-    - readline =8.3 =h8b90a29_1
+    - readline =8.3 =hf868849_2
     - setuptools =75.3.0 =pyhd8ed1ab_0
     - sip =6.8.3 =py38hb9fa5a8_0
     - six =1.16.0 =pyh6c4a22f_0

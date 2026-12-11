@@ -75,8 +75,8 @@ requirements:
     - glib-tools =2.90.2 =hd6da7f6_0
     - graphite2 =1.3.15 =h54a6638_1
     - greenlet =3.0.3 =py38h17151c0_0
-    - gst-plugins-base =1.28.9 =h529f21b_4
-    - gstreamer =1.28.9 =h00814a1_4
+    - gst-plugins-base =1.28.10 =hcc663b1_0
+    - gstreamer =1.28.10 =h00814a1_0
     - h2 =4.1.0 =pyhd8ed1ab_0
     - hpack =4.0.0 =pyh9f0ad1d_0
     - hyperframe =6.0.1 =pyhd8ed1ab_0
@@ -114,7 +114,7 @@ requirements:
     - libglvnd =1.7.0 =ha4b6fd6_5
     - libglx =1.7.0 =ha4b6fd6_5
     - libgomp =16.2.0 =he0feb66_7
-    - libharfbuzz =15.2.0 =h3ca84f1_0
+    - libharfbuzz =15.2.0 =h3ca84f1_1
     - libiconv =1.18 =h0cb94f2_3
     - libjpeg-turbo =3.2.1 =h7cc23a3_0
     - libllvm23 =23.1.7 =h1f54d52_0
@@ -179,7 +179,7 @@ requirements:
     - pyxdg =0.28 =pyhd8ed1ab_0
     - pyzmq =26.2.0 =py38h6c80b9a_0
     - qt-main =5.15.15 =h196ae41_11
-    - readline =8.3 =hd6e31c0_1
+    - readline =8.3 =h45f7bd0_2
     - service-identity =24.2.0 =pyha770c72_0
     - service_identity =24.2.0 =hd8ed1ab_1
     - setuptools =75.3.0 =pyhd8ed1ab_0
