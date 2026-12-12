@@ -110,7 +110,7 @@ requirements:
     - gstreamer =1.26.11 =hf552038_0
     - harfbuzz =15.0.0 =h8af1aa0_0
     - icu =78.3 =py311h3512406_2
-    - idna =3.21 =pyh5ded981_0
+    - idna =3.22 =pyh5ded981_0
     - imagesize =2.0.1 =pyhd8ed1ab_0
     - importlib-metadata =10.0.0 =pyh5ded981_0
     - importlib_resources =7.1.0 =pyhd8ed1ab_0
@@ -153,24 +153,24 @@ requirements:
     - libdeflate =1.26 =h25425e3_0
     - libdrm =2.4.134 =h5bc82ec_0
     - libedit =3.1.20260512 =pl5321hc48eb74_0
-    - libegl =1.7.0 =hd24410f_5
-    - libegl-devel =1.7.0 =hd24410f_5
+    - libegl =1.7.1 =hd24410f_0
+    - libegl-devel =1.7.1 =hd24410f_0
     - libevent =2.1.12 =h5c01fa6_2
     - libexpat =2.11.0 =h4154aff_0
     - libffi =3.7.0 =hdaad0be_1
     - libflac =1.5.0 =hcae7ad3_2
     - libfreetype =2.15.0 =h8af1aa0_0
     - libfreetype6 =2.15.0 =h9cc7050_0
-    - libgcc =16.2.0 =h205dda4_7
-    - libgfortran =16.2.0 =he9431aa_7
-    - libgfortran5 =16.2.0 =hc864f27_7
-    - libgl =1.7.0 =hd24410f_5
-    - libgl-devel =1.7.0 =hd24410f_5
+    - libgcc =16.2.0 =h205dda4_8
+    - libgfortran =16.2.0 =he9431aa_8
+    - libgfortran5 =16.2.0 =hc864f27_8
+    - libgl =1.7.1 =hd24410f_0
+    - libgl-devel =1.7.1 =hd24410f_0
     - libglib =2.90.2 =h417b6b3_0
-    - libglvnd =1.7.0 =hd24410f_5
-    - libglx =1.7.0 =hd24410f_5
-    - libglx-devel =1.7.0 =hd24410f_5
-    - libgomp =16.2.0 =h8acb6b2_7
+    - libglvnd =1.7.1 =hd24410f_0
+    - libglx =1.7.1 =hd24410f_0
+    - libglx-devel =1.7.1 =hd24410f_0
+    - libgomp =16.2.0 =h8acb6b2_8
     - libharfbuzz =15.0.0 =h8f7ccb3_0
     - libharfbuzz-devel =15.0.0 =h8f7ccb3_0
     - libiconv =1.18 =h1ea5142_3
@@ -183,7 +183,7 @@ requirements:
     - libntlm =1.8 =h29ee22c_3
     - libogg =1.3.5 =h8c2e508_2
     - libopenblas =0.3.34 =pthreads_h4148b7d_2
-    - libopengl =1.7.0 =hd24410f_5
+    - libopengl =1.7.1 =hd24410f_0
     - libopus =1.6.1 =h29ee22c_1
     - libpango =1.58.2 =h1a0baab_3
     - libpango-devel =1.58.2 =h12dfbc4_3
@@ -196,7 +196,7 @@ requirements:
     - libsodium =1.0.22 =h29ee22c_3
     - libspatialindex =2.1.0 =h4125222_2
     - libsqlite =3.54.1 =h399dd60_0
-    - libstdcxx =16.2.0 =hef695bb_7
+    - libstdcxx =16.2.0 =hef695bb_8
     - libsystemd0 =262.2 =hd1ea486_2
     - libtiff =4.7.2 =hab11da1_2
     - libuuid =2.42.4 =hd6fdeab_1
@@ -260,7 +260,7 @@ requirements:
     - psutil =7.2.2 =py312h898233f_4
     - pthread-stubs =0.4 =h5bc82ec_1004
     - ptyprocess =0.7.0 =pyhd8ed1ab_1
-    - pulseaudio-client =17.0 =hcdf0bd4_4
+    - pulseaudio-client =17.0 =hcdf0bd4_5
     - pure_eval =0.2.4 =pyhd8ed1ab_0
     - pycodestyle =2.12.1 =pyhd8ed1ab_1
     - pyconify =0.3.0 =pyhd8ed1ab_0

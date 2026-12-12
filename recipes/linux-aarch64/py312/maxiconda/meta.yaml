@@ -31,7 +31,7 @@ requirements:
     - bitarray =3.12.5 =py312h898233f_0
     - cython =3.3.2 =py312ha0e5879_0
     - grayskull =3.2.0 =pyhc364b38_0
-    - hypothesis =6.170.44 =py311h8ca180e_0
+    - hypothesis =6.173.2 =py311h8ca180e_0
     - ipython =9.19.1 =pyh53cf698_0
     - jinja2 =3.1.6 =pyhcf101f3_1
     - matplotlib =3.11.2 =py312h8025657_2
@@ -73,7 +73,7 @@ requirements:
     - alsa-lib =1.2.16.1 =h5bc82ec_1
     - annotated-types =0.8.0 =pyhd8ed1ab_0
     - anyio =4.16.0 =pyh5ded981_1
-    - archspec =0.2.6 =pyhd8ed1ab_0
+    - archspec =0.2.9 =pyh5ded981_0
     - argon2-cffi =25.1.0 =pyhd8ed1ab_0
     - argon2-cffi-bindings =26.2.0 =py312h84d9e0c_0
     - arrow =1.4.0 =pyhcf101f3_0
@@ -142,9 +142,9 @@ requirements:
     - fribidi =1.0.18 =h5bc82ec_0
     - frozendict =2.5.0 =pyhb5810a6_0
     - frozenlist =1.8.0 =py312h4346b9d_1
-    - gcc_impl_linux-aarch64 =16.2.0 =h5425ead_7
+    - gcc_impl_linux-aarch64 =16.2.0 =h309c576_8
     - gcc_linux-aarch64 =16.2.0 =h25cc031_4
-    - gfortran_impl_linux-aarch64 =16.2.0 =h339fd1e_7
+    - gfortran_impl_linux-aarch64 =16.2.0 =h339fd1e_8
     - gitdb =4.0.12 =pyhd8ed1ab_0
     - gitpython =3.2.1 =pyh5ded981_0
     - glib =2.90.2 =h2cdff7d_0
@@ -155,7 +155,7 @@ requirements:
     - gsl =2.7 =h294027d_0
     - gst-plugins-base =1.26.11 =hd6b5e5b_0
     - gstreamer =1.26.11 =hf552038_0
-    - gxx_impl_linux-aarch64 =16.2.0 =h1e3c31f_7
+    - gxx_impl_linux-aarch64 =16.2.0 =h1e3c31f_8
     - gxx_linux-aarch64 =16.2.0 =hf0d1358_4
     - h11 =0.16.0 =pyhcf101f3_1
     - h2 =4.4.1 =pyhcf101f3_0
@@ -166,7 +166,7 @@ requirements:
     - httpx2 =2.12.0 =pyhe5d96d1_1
     - hyperframe =6.1.0 =pyhd8ed1ab_0
     - icu =78.3 =py311h3512406_2
-    - idna =3.21 =pyh5ded981_0
+    - idna =3.22 =pyh5ded981_0
     - importlib-metadata =10.0.0 =pyh5ded981_0
     - iniconfig =2.3.1 =pyhd8ed1ab_0
     - ipykernel =6.31.0 =pyha191276_0
@@ -211,8 +211,8 @@ requirements:
     - libdeflate =1.26 =h25425e3_0
     - libdrm =2.4.134 =h5bc82ec_0
     - libedit =3.1.20260512 =pl5321hc48eb74_0
-    - libegl =1.7.0 =hd24410f_5
-    - libegl-devel =1.7.0 =hd24410f_5
+    - libegl =1.7.1 =hd24410f_0
+    - libegl-devel =1.7.1 =hd24410f_0
     - libev =4.33 =h80f16a2_3
     - libevent =2.1.12 =h5c01fa6_2
     - libexpat =2.11.0 =h4154aff_0
@@ -220,18 +220,18 @@ requirements:
     - libflac =1.5.0 =hcae7ad3_2
     - libfreetype =2.15.0 =h8af1aa0_0
     - libfreetype6 =2.15.0 =h9cc7050_0
-    - libgcc =16.2.0 =h205dda4_7
-    - libgcc-devel_linux-aarch64 =16.2.0 =hc0c2482_107
-    - libgcc-ng =16.2.0 =he9431aa_7
-    - libgfortran =16.2.0 =he9431aa_7
-    - libgfortran5 =16.2.0 =hc864f27_7
-    - libgl =1.7.0 =hd24410f_5
-    - libgl-devel =1.7.0 =hd24410f_5
+    - libgcc =16.2.0 =h205dda4_8
+    - libgcc-devel_linux-aarch64 =16.2.0 =hc0c2482_108
+    - libgcc-ng =16.2.0 =he9431aa_8
+    - libgfortran =16.2.0 =he9431aa_8
+    - libgfortran5 =16.2.0 =hc864f27_8
+    - libgl =1.7.1 =hd24410f_0
+    - libgl-devel =1.7.1 =hd24410f_0
     - libglib =2.90.2 =h417b6b3_0
-    - libglvnd =1.7.0 =hd24410f_5
-    - libglx =1.7.0 =hd24410f_5
-    - libglx-devel =1.7.0 =hd24410f_5
-    - libgomp =16.2.0 =h8acb6b2_7
+    - libglvnd =1.7.1 =hd24410f_0
+    - libglx =1.7.1 =hd24410f_0
+    - libglx-devel =1.7.1 =hd24410f_0
+    - libgomp =16.2.0 =h8acb6b2_8
     - libharfbuzz =15.0.0 =h8f7ccb3_0
     - libharfbuzz-devel =15.0.0 =h8f7ccb3_0
     - libiconv =1.18 =h1ea5142_3
@@ -248,7 +248,7 @@ requirements:
     - libntlm =1.8 =h29ee22c_3
     - libogg =1.3.5 =h8c2e508_2
     - libopenblas =0.3.34 =pthreads_h4148b7d_2
-    - libopengl =1.7.0 =hd24410f_5
+    - libopengl =1.7.1 =hd24410f_0
     - libopus =1.6.1 =h29ee22c_1
     - libpango =1.58.2 =h1a0baab_3
     - libpango-devel =1.58.2 =h12dfbc4_3
@@ -258,14 +258,14 @@ requirements:
     - libpsl =0.23.1 =hb8431ed_1
     - libpython =3.12.16 =h3cfa5a6_0_cpython
     - libraqm =0.11.0 =hd2f8911_0
-    - libsanitizer =16.2.0 =h73cac2c_7
+    - libsanitizer =16.2.0 =h73cac2c_8
     - libsndfile =1.2.2 =h8c5b0c2_4
     - libsodium =1.0.22 =h29ee22c_3
     - libsolv =0.7.41 =h6e0bd25_0
     - libsqlite =3.54.1 =h399dd60_0
     - libssh2 =1.11.1 =h82fc6c2_3
-    - libstdcxx =16.2.0 =hef695bb_7
-    - libstdcxx-devel_linux-aarch64 =16.2.0 =h082e5f6_107
+    - libstdcxx =16.2.0 =hef695bb_8
+    - libstdcxx-devel_linux-aarch64 =16.2.0 =h082e5f6_108
     - libsystemd0 =262.2 =hd1ea486_2
     - libtiff =4.7.2 =hab11da1_2
     - libuuid =2.42.4 =hd6fdeab_1
@@ -330,7 +330,7 @@ requirements:
     - propcache =0.5.4 =py312h363f31d_3
     - pthread-stubs =0.4 =h5bc82ec_1004
     - ptyprocess =0.7.0 =pyhd8ed1ab_1
-    - pulseaudio-client =17.0 =hcdf0bd4_4
+    - pulseaudio-client =17.0 =hcdf0bd4_5
     - pure_eval =0.2.4 =pyhd8ed1ab_0
     - py-rattler =0.28.1 =py311h40f29f8_0
     - pybind11-abi =11 =hc364b38_1
@@ -391,7 +391,7 @@ requirements:
     - r-diagram =1.6.5 =r45ha770c72_5
     - r-digest =0.6.39 =r45h2d8218d_1
     - r-dplyr =1.2.1 =r45h2d8218d_1
-    - r-dtplyr =1.3.3 =r45hc72bb7e_0
+    - r-dtplyr =1.3.3 =r45hacb3a79_1
     - r-e1071 =1.7_17 =r45h08b74da_0
     - r-ellipsis =0.3.3 =r45hc4d5023_1
     - r-evaluate =1.0.5 =r45hacb3a79_2
@@ -462,7 +462,7 @@ requirements:
     - r-openssl =2.6.0 =r45h423a7a1_0
     - r-otel =0.2.0 =r45hc72bb7e_1
     - r-parallelly =1.50.0 =r45hc4d5023_1
-    - r-pbdzmq =0.3_14 =r45he63f4dc_1
+    - r-pbdzmq =0.3_14 =r45h0c43a32_2
     - r-pillar =1.11.1 =r45hacb3a79_1
     - r-pkgconfig =2.0.3 =r45hacb3a79_6
     - r-plyr =1.8.9 =r45h2d8218d_4

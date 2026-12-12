@@ -126,8 +126,8 @@ requirements:
     - freetype =2.15.0 =h8af1aa0_0
     - fribidi =1.0.18 =h5bc82ec_0
     - frozenlist =1.7.0 =py39h5064d8f_0
-    - gcc_impl_linux-aarch64 =16.2.0 =h5425ead_7
-    - gfortran_impl_linux-aarch64 =16.2.0 =h339fd1e_7
+    - gcc_impl_linux-aarch64 =16.2.0 =h309c576_8
+    - gfortran_impl_linux-aarch64 =16.2.0 =h339fd1e_8
     - glib =2.84.3 =h701fa2e_0
     - glib-tools =2.84.3 =hc87f4d4_0
     - gmp =6.3.0 =h4d6b352_3
@@ -137,7 +137,7 @@ requirements:
     - gsl =2.7 =h294027d_0
     - gst-plugins-base =1.24.11 =h83ffb7f_0
     - gstreamer =1.24.11 =h17c303d_0
-    - gxx_impl_linux-aarch64 =16.2.0 =h1e3c31f_7
+    - gxx_impl_linux-aarch64 =16.2.0 =h1e3c31f_8
     - h11 =0.16.0 =pyhd8ed1ab_0
     - h2 =4.2.0 =pyhd8ed1ab_0
     - harfbuzz =11.4.5 =he4899c9_0
@@ -183,14 +183,14 @@ requirements:
     - libbrotlienc =1.2.1 =hb247b97_1
     - libcap =2.78 =hfcc8634_1
     - libcblas =3.11.0 =12_hd72aa62_openblas
-    - libclang-cpp20.1 =20.1.8 =default_he224ccd_18
+    - libclang-cpp20.1 =20.1.8 =default_he224ccd_19
     - libclang13 =21.1.0 =default_h94a09a5_1
     - libcups =2.3.3 =h5cdc715_5
     - libcurl =8.18.0 =h7bfdcfb_0
     - libdeflate =1.25 =hfa851ae_1
     - libdrm =2.4.134 =h5bc82ec_0
     - libedit =3.1.20260512 =pl5321hc48eb74_0
-    - libegl =1.7.0 =hd24410f_5
+    - libegl =1.7.1 =hd24410f_0
     - libev =4.33 =h80f16a2_3
     - libevent =2.1.12 =h5c01fa6_2
     - libexpat =2.11.0 =h4154aff_0
@@ -198,17 +198,17 @@ requirements:
     - libflac =1.5.0 =hcae7ad3_2
     - libfreetype =2.15.0 =h8af1aa0_0
     - libfreetype6 =2.15.0 =h9cc7050_0
-    - libgcc =16.2.0 =h205dda4_7
-    - libgcc-devel_linux-aarch64 =16.2.0 =hc0c2482_107
-    - libgcc-ng =16.2.0 =he9431aa_7
-    - libgfortran =16.2.0 =he9431aa_7
-    - libgfortran-ng =16.2.0 =he9431aa_7
-    - libgfortran5 =16.2.0 =hc864f27_7
-    - libgl =1.7.0 =hd24410f_5
+    - libgcc =16.2.0 =h205dda4_8
+    - libgcc-devel_linux-aarch64 =16.2.0 =hc0c2482_108
+    - libgcc-ng =16.2.0 =he9431aa_8
+    - libgfortran =16.2.0 =he9431aa_8
+    - libgfortran-ng =16.2.0 =he9431aa_8
+    - libgfortran5 =16.2.0 =hc864f27_8
+    - libgl =1.7.1 =hd24410f_0
     - libglib =2.84.3 =h75d4a95_0
-    - libglvnd =1.7.0 =hd24410f_5
-    - libglx =1.7.0 =hd24410f_5
-    - libgomp =16.2.0 =h8acb6b2_7
+    - libglvnd =1.7.1 =hd24410f_0
+    - libglx =1.7.1 =hd24410f_0
+    - libgomp =16.2.0 =h8acb6b2_8
     - libiconv =1.18 =h1ea5142_3
     - libjpeg-turbo =3.2.1 =h5bc82ec_0
     - liblapack =3.11.0 =12_h88aeb00_openblas
@@ -221,19 +221,19 @@ requirements:
     - libntlm =1.8 =h29ee22c_3
     - libogg =1.3.5 =h8c2e508_2
     - libopenblas =0.3.34 =pthreads_h4148b7d_2
-    - libopengl =1.7.0 =hd24410f_5
+    - libopengl =1.7.1 =hd24410f_0
     - libopus =1.6.1 =h29ee22c_1
     - libpciaccess =0.19 =he30d5cf_1
     - libpng =1.6.59 =hf9b7768_0
     - libpq =17.7 =haf03d9f_1
-    - libsanitizer =16.2.0 =h73cac2c_7
+    - libsanitizer =16.2.0 =h73cac2c_8
     - libsndfile =1.2.2 =h8c5b0c2_4
     - libsodium =1.0.20 =h68df207_0
     - libsqlite =3.53.4 =hd26f1b6_102
     - libssh2 =1.11.1 =h82fc6c2_3
-    - libstdcxx =16.2.0 =hef695bb_7
-    - libstdcxx-devel_linux-aarch64 =16.2.0 =h082e5f6_107
-    - libstdcxx-ng =16.2.0 =hdbbeba8_7
+    - libstdcxx =16.2.0 =hef695bb_8
+    - libstdcxx-devel_linux-aarch64 =16.2.0 =h082e5f6_108
+    - libstdcxx-ng =16.2.0 =hdbbeba8_8
     - libsystemd0 =262.2 =hd1ea486_2
     - libtiff =4.7.2 =h45f9f85_1
     - libuuid =2.42.4 =hd6fdeab_1
@@ -347,7 +347,7 @@ requirements:
     - r-diagram =1.6.5 =r45ha770c72_5
     - r-digest =0.6.39 =r45h2d8218d_1
     - r-dplyr =1.2.1 =r45h2d8218d_1
-    - r-dtplyr =1.3.3 =r45hc72bb7e_0
+    - r-dtplyr =1.3.3 =r45hacb3a79_1
     - r-e1071 =1.7_17 =r45h08b74da_0
     - r-ellipsis =0.3.3 =r45hc4d5023_1
     - r-evaluate =1.0.5 =r45hacb3a79_2
@@ -418,7 +418,7 @@ requirements:
     - r-openssl =2.6.0 =r45h423a7a1_0
     - r-otel =0.2.0 =r45hc72bb7e_1
     - r-parallelly =1.50.0 =r45hc4d5023_1
-    - r-pbdzmq =0.3_14 =r45he63f4dc_1
+    - r-pbdzmq =0.3_14 =r45h0c43a32_2
     - r-pillar =1.11.1 =r45hacb3a79_1
     - r-pkgconfig =2.0.3 =r45hacb3a79_6
     - r-plyr =1.8.9 =r45h2d8218d_4

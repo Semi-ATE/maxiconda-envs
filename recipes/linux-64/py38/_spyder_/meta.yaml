@@ -152,23 +152,23 @@ requirements:
     - libdeflate =1.26 =h351257e_0
     - libdrm =2.4.134 =h7cc23a3_0
     - libedit =3.1.20260512 =pl5321h373387f_0
-    - libegl =1.7.0 =ha4b6fd6_5
+    - libegl =1.7.1 =ha4b6fd6_0
     - libevent =2.1.12 =h5348a74_2
     - libexpat =2.11.0 =hd2095e1_0
     - libffi =3.7.0 =h81df57d_1
     - libflac =1.5.0 =h83007cd_2
     - libfreetype =2.15.0 =ha770c72_0
     - libfreetype6 =2.15.0 =h5e6c136_0
-    - libgcc =16.2.0 =ha9f2e26_7
-    - libgcc-ng =16.2.0 =h69a702a_7
-    - libgfortran =16.2.0 =h69a702a_7
-    - libgfortran-ng =16.2.0 =h69a702a_7
-    - libgfortran5 =16.2.0 =h6b99dfc_7
-    - libgl =1.7.0 =ha4b6fd6_5
+    - libgcc =16.2.0 =ha9f2e26_8
+    - libgcc-ng =16.2.0 =h69a702a_8
+    - libgfortran =16.2.0 =h69a702a_8
+    - libgfortran-ng =16.2.0 =h69a702a_8
+    - libgfortran5 =16.2.0 =h6b99dfc_8
+    - libgl =1.7.1 =ha4b6fd6_0
     - libglib =2.90.2 =hb382ddc_0
-    - libglvnd =1.7.0 =ha4b6fd6_5
-    - libglx =1.7.0 =ha4b6fd6_5
-    - libgomp =16.2.0 =he0feb66_7
+    - libglvnd =1.7.1 =ha4b6fd6_0
+    - libglx =1.7.1 =ha4b6fd6_0
+    - libgomp =16.2.0 =he0feb66_8
     - libharfbuzz =15.0.0 =h23af247_0
     - libharfbuzz-devel =15.0.0 =h23af247_0
     - libiconv =1.18 =h0cb94f2_3
@@ -192,8 +192,8 @@ requirements:
     - libsodium =1.0.18 =h36c2ea0_1
     - libspatialindex =2.0.0 =he02047a_0
     - libsqlite =3.54.1 =h13e7031_0
-    - libstdcxx =16.2.0 =h934c35e_7
-    - libstdcxx-ng =16.2.0 =hdf11a46_7
+    - libstdcxx =16.2.0 =h934c35e_8
+    - libstdcxx-ng =16.2.0 =hdf11a46_8
     - libsystemd0 =262.2 =h26e0ef7_2
     - libtiff =4.7.2 =h6d37cbf_2
     - libuuid =2.42.4 =hcfc3c73_1
@@ -256,7 +256,7 @@ requirements:
     - psutil =6.0.0 =py38hfb59056_0
     - pthread-stubs =0.4 =h7cc23a3_1004
     - ptyprocess =0.7.0 =pyhd3deb0d_0
-    - pulseaudio-client =17.0 =hb10c1b2_4
+    - pulseaudio-client =17.0 =hb10c1b2_5
     - pure_eval =0.2.3 =pyhd8ed1ab_0
     - pycodestyle =2.9.1 =pyhd8ed1ab_0
     - pycparser =2.22 =pyhd8ed1ab_0
