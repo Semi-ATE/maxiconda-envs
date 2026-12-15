@@ -55,7 +55,7 @@ requirements:
     - bcrypt =5.1.0 =py311ha6e1976_1
     - beautifulsoup4 =4.15.0 =pyha770c72_0
     - binaryornot =0.6.0 =pyhcf101f3_0
-    - black =26.10.1 =pyh5ded981_0
+    - black =26.12.0 =pyh5ded981_0
     - brotli =1.2.1 =h505cf86_1
     - brotli-bin =1.2.1 =h9908984_1
     - bzip2 =1.0.8 =hda65f42_10
@@ -99,7 +99,7 @@ requirements:
     - freetype =2.15.0 =ha770c72_0
     - fribidi =1.0.18 =h7cc23a3_0
     - frozenlist =1.8.0 =py311h8485e21_1
-    - fzf =0.75.0 =hfc2019e_0
+    - fzf =0.76.0 =hfc2019e_0
     - giflib =6.1.3 =hebe6cf0_2
     - glib =2.90.2 =hdecbc42_0
     - glib-tools =2.90.2 =hd6da7f6_0
@@ -192,7 +192,7 @@ requirements:
     - libpq =18.7 =h3883810_2
     - libpython =3.11.18 =ha57cdbe_0_cpython
     - libraqm =0.11.0 =h6406941_0
-    - libsndfile =1.2.2 =ha73b389_4
+    - libsndfile =1.2.2 =ha73b389_5
     - libsodium =1.0.22 =hebe6cf0_3
     - libspatialindex =2.1.0 =hee9eb32_2
     - libsqlite =3.54.1 =h13e7031_0
@@ -224,7 +224,7 @@ requirements:
     - mpfr =4.2.2 =ha2cb11d_1
     - mpg123 =1.34.1 =h877a99e_0
     - mpmath =1.4.1 =pyhd8ed1ab_0
-    - multidict =7.2.1 =py311h92159aa_1
+    - multidict =7.2.1 =py311h5f194a9_2
     - munkres =1.1.4 =pyhd8ed1ab_1
     - mypy_extensions =1.2.0 =pyh5ded981_1
     - nbclient =0.11.0 =pyhcf101f3_1
@@ -252,7 +252,7 @@ requirements:
     - pillow =13.0.0 =py311hf303fd3_1
     - pip =26.3.1 =pyh8b19718_0
     - pixman =0.46.4 =h54a6638_3
-    - platformdirs =4.14.10 =pyh5ded981_0
+    - platformdirs =4.15.0 =pyh5ded981_0
     - pluggy =1.7.0 =pyh5ded981_0
     - ply =3.11 =pyhd8ed1ab_3
     - prompt-toolkit =3.0.53 =pyha770c72_0
@@ -295,7 +295,7 @@ requirements:
     - pytoolconfig =1.4.0 =pyh5ded981_0
     - pyuca =1.2 =pyhd8ed1ab_2
     - pyxdg =0.28 =pyhd8ed1ab_0
-    - pyyaml =6.0.3 =py311h364832d_4
+    - pyyaml =6.0.5 =py311h364832d_0
     - pyzmq =27.3.0 =py311hcbe55da_1
     - qdarkstyle =3.2.3 =pyhd8ed1ab_1
     - qhull =2020.2 =haf43d43_6
@@ -344,13 +344,13 @@ requirements:
     - tomlkit =0.15.3 =pyh5ded981_0
     - tornado =6.6.2 =py311h194be0f_0
     - traitlets =5.16.1 =pyhcf101f3_0
-    - turbohtml =1.17.0 =py311h194be0f_0
+    - turbohtml =1.17.2 =py311h194be0f_0
     - typing-extensions =4.16.0 =h69aa097_0
     - typing_extensions =4.16.0 =pyhcf101f3_0
     - tzdata =2026e =h5d301ff_0
     - ujson =6.1.0 =py311hdfc3925_1
     - unicodedata2 =18.0.0 =py311h0d48ccd_2
-    - urllib3 =2.8.0 =pyh5ded981_1
+    - urllib3 =2.8.1 =pyh5ded981_0
     - watchdog =7.1.1 =py311hf8ae3fa_0
     - wayland =1.26.0 =hc1c935e_2
     - wcwidth =0.9.6 =py311hd139983_0
