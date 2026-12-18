@@ -53,9 +53,9 @@ requirements:
     - font-ttf-dejavu-sans-mono =2.37 =hab24e00_0
     - font-ttf-inconsolata =3.000 =h77eed37_0
     - font-ttf-source-code-pro =2.038 =h77eed37_0
-    - font-ttf-ubuntu =0.83 =h77eed37_4
+    - font-ttf-ubuntu =0.83 =hc364b38_5
     - fontconfig =2.18.4 =ha4b22b4_0
-    - fonts-conda-ecosystem =1 =0
+    - fonts-conda-ecosystem =1 =hc364b38_1
     - fonts-conda-forge =1 =hc364b38_1
     - fribidi =1.0.18 =h5bc82ec_0
     - glib =2.90.2 =h2cdff7d_0
@@ -83,12 +83,12 @@ requirements:
     - libdrm =2.4.134 =h5bc82ec_0
     - libedit =3.1.20260512 =pl5321hc48eb74_0
     - libegl =1.7.1 =hd24410f_0
-    - libevent =2.1.12 =h5c01fa6_2
+    - libevent =2.1.13 =h5c01fa6_0
     - libexpat =2.11.0 =h4154aff_0
     - libffi =3.7.0 =hdaad0be_1
     - libflac =1.5.0 =hcae7ad3_2
-    - libfreetype =2.15.0 =h8af1aa0_0
-    - libfreetype6 =2.15.0 =h9cc7050_0
+    - libfreetype =2.15.0 =h22914b5_1
+    - libfreetype6 =2.15.0 =h4195f3e_1
     - libgcc =16.2.0 =h205dda4_8
     - libgcc-ng =16.2.0 =he9431aa_8
     - libgfortran =16.2.0 =he9431aa_8
@@ -163,7 +163,7 @@ requirements:
     - pyvisa =1.14.1 =pyhd8ed1ab_0
     - pyxdg =0.28 =pyhd8ed1ab_0
     - pyzmq =26.2.0 =py38h857d6e0_0
-    - qt-main =5.15.15 =hff88a65_11
+    - qt-main =5.15.15 =h4230f4a_11
     - readline =8.3 =hc79d7d1_2
     - setuptools =75.3.0 =pyhd8ed1ab_0
     - sip =6.8.3 =py38hed0da46_0

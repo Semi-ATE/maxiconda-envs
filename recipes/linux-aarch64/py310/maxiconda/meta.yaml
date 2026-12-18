@@ -118,13 +118,13 @@ requirements:
     - font-ttf-dejavu-sans-mono =2.37 =hab24e00_0
     - font-ttf-inconsolata =3.000 =h77eed37_0
     - font-ttf-source-code-pro =2.038 =h77eed37_0
-    - font-ttf-ubuntu =0.83 =h77eed37_4
+    - font-ttf-ubuntu =0.83 =hc364b38_5
     - fontconfig =2.18.4 =ha4b22b4_0
-    - fonts-conda-ecosystem =1 =0
+    - fonts-conda-ecosystem =1 =hc364b38_1
     - fonts-conda-forge =1 =hc364b38_1
     - fonttools =4.63.0 =py310h2d8da20_0
     - fqdn =1.5.1 =pyhd8ed1ab_1
-    - freetype =2.15.0 =h8af1aa0_0
+    - freetype =2.15.0 =h3c7014a_1
     - fribidi =1.0.18 =h5bc82ec_0
     - frozenlist =1.8.0 =py310h6b021dd_0
     - gcc_impl_linux-aarch64 =16.2.0 =h309c576_8
@@ -200,8 +200,8 @@ requirements:
     - libexpat =2.11.0 =h4154aff_0
     - libffi =3.7.0 =hdaad0be_1
     - libflac =1.5.0 =hcae7ad3_2
-    - libfreetype =2.15.0 =h8af1aa0_0
-    - libfreetype6 =2.15.0 =h9cc7050_0
+    - libfreetype =2.15.0 =h22914b5_1
+    - libfreetype6 =2.15.0 =h4195f3e_1
     - libgcc =16.2.0 =h205dda4_8
     - libgcc-devel_linux-aarch64 =16.2.0 =hc0c2482_108
     - libgcc-ng =16.2.0 =he9431aa_8
@@ -247,7 +247,7 @@ requirements:
     - libuuid =2.42.4 =hd6fdeab_1
     - libuv =1.52.1 =h80f16a2_1
     - libvorbis =1.3.7 =h2f78004_3
-    - libvulkan-loader =1.4.363.0 =h1a77ef7_0
+    - libvulkan-loader =1.4.370.0 =h1a77ef7_0
     - libwebp-base =1.6.0 =ha2e29f5_1
     - libxcb =1.17.0 =h3f04742_3
     - libxcrypt =4.4.38 =h80f16a2_0
@@ -282,7 +282,7 @@ requirements:
     - openssl =3.6.5 =he6ad1d5_0
     - overrides =7.7.0 =pyhd8ed1ab_1
     - packaging =26.4 =pyhc364b38_0
-    - pandoc =3.14 =h8af1aa0_1
+    - pandoc =3.15 =h8af1aa0_0
     - pandocfilters =1.5.0 =pyhd8ed1ab_0
     - pango =1.58.2 =ha8baf52_3
     - parso =0.8.7 =pyhcf101f3_0
@@ -336,7 +336,7 @@ requirements:
     - r-bslib =0.12.0 =r45hacb3a79_1
     - r-cachem =1.1.0 =r45hc4d5023_3
     - r-callr =3.7.6 =r45hacb3a79_3
-    - r-caret =7.0_1 =r45h0557e7b_0
+    - r-caret =7.0_1 =r45hc4d5023_1
     - r-cellranger =1.1.0 =r45hacb3a79_1009
     - r-class =7.3_24 =r45hc4d5023_1
     - r-cli =3.6.6 =r45h2d8218d_1
@@ -377,19 +377,19 @@ requirements:
     - r-ggplot2 =4.0.5 =r45h9cad52b_1
     - r-gistr =0.9.0 =r45hc72bb7e_4
     - r-glmnet =5.0 =r45h0994f4b_1
-    - r-globals =0.20.0 =r45hacb3a79_1
+    - r-globals =0.21.0 =r45hacb3a79_0
     - r-glue =1.8.1 =r45hc4d5023_1
     - r-googledrive =2.1.2 =r45hacb3a79_2
     - r-googlesheets4 =1.1.3 =r45h9cad52b_1
     - r-gower =1.0.2 =r45hc4d5023_1
     - r-gtable =0.3.6 =r45hacb3a79_2
-    - r-hardhat =1.4.4 =r45hacb3a79_0
+    - r-hardhat =1.4.4 =r45hacb3a79_1
     - r-haven =2.5.5 =r45h9b9f9e1_2
     - r-hexbin =1.28.6 =r45hfb23ec8_1
     - r-highr =0.12 =r45hacb3a79_1
     - r-hms =1.1.4 =r45hacb3a79_1
     - r-htmltools =0.5.9 =r45h2d8218d_1
-    - r-htmlwidgets =1.6.4 =r45h785f33e_4
+    - r-htmlwidgets =1.6.4 =r45h9cad52b_5
     - r-httpcode =0.3.0 =r45h8af1aa0_6
     - r-httpuv =1.6.17 =r45h9b9f9e1_1
     - r-httr =1.4.9 =r45hacb3a79_1
@@ -409,7 +409,7 @@ requirements:
     - r-lava =1.9.3 =r45hacb3a79_1
     - r-lazyeval =0.2.3 =r45hc4d5023_1
     - r-lifecycle =1.0.5 =r45hacb3a79_1
-    - r-listenv =1.1.0 =r45hacb3a79_1
+    - r-listenv =1.2.0 =r45hacb3a79_0
     - r-lobstr =1.2.2 =r45h2d8218d_1
     - r-lubridate =1.9.5 =r45hc4d5023_1
     - r-magrittr =2.0.5 =r45hc4d5023_1
@@ -454,15 +454,15 @@ requirements:
     - r-rcppeigen =0.5.0.1_1 =r45h4f966d8_1
     - r-readr =2.2.0 =r45h2d8218d_1
     - r-readxl =1.6.0 =r45h418de00_0
-    - r-recipes =1.4.0 =r45hacb3a79_0
+    - r-recipes =1.4.0 =r45hacb3a79_1
     - r-recommended =4.5 =r45hd8ed1ab_1008
     - r-rematch =2.0.0 =r45hacb3a79_3
     - r-rematch2 =2.1.2 =r45hacb3a79_6
     - r-repr =1.1.7 =r45h9cad52b_3
-    - r-reprex =2.1.1 =r45hc72bb7e_2
+    - r-reprex =2.1.1 =r45hacb3a79_3
     - r-reshape2 =1.4.5 =r45h2d8218d_1
     - r-rlang =1.3.0 =r45h2d8218d_1
-    - r-rmarkdown =2.32 =r45hacb3a79_0
+    - r-rmarkdown =2.32 =r45hacb3a79_1
     - r-rpart =4.1.27 =r45hc4d5023_1
     - r-rstudioapi =0.19.0 =r45hacb3a79_1
     - r-rvest =1.1.0 =r45hacb3a79_0
@@ -473,7 +473,7 @@ requirements:
     - r-shape =1.4.6.1 =r45ha770c72_3
     - r-shiny =1.14.0 =r45h9cad52b_1
     - r-sourcetools =0.1.7_2 =r45h2d8218d_1
-    - r-sparsevctrs =0.3.6 =r45h0557e7b_0
+    - r-sparsevctrs =0.3.6 =r45hc4d5023_1
     - r-spatial =7.3_19 =r45hc4d5023_1
     - r-squarem =2026.1 =r45hacb3a79_1
     - r-stringi =1.8.9 =r45h0c102a8_1

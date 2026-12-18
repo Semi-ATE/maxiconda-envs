@@ -82,12 +82,12 @@ requirements:
     - font-ttf-dejavu-sans-mono =2.37 =hab24e00_0
     - font-ttf-inconsolata =3.000 =h77eed37_0
     - font-ttf-source-code-pro =2.038 =h77eed37_0
-    - font-ttf-ubuntu =0.83 =h77eed37_4
+    - font-ttf-ubuntu =0.83 =hc364b38_5
     - fontconfig =2.18.4 =h4db4eae_0
-    - fonts-conda-ecosystem =1 =0
+    - fonts-conda-ecosystem =1 =hc364b38_1
     - fonts-conda-forge =1 =hc364b38_1
     - fonttools =4.38.0 =py37h540881e_0
-    - freetype =2.15.0 =ha770c72_0
+    - freetype =2.15.0 =h83a4d98_1
     - gettext =0.25.1 =h0e23cf9_2
     - gettext-tools =0.25.1 =h0e23cf9_2
     - giflib =5.2.2 =ha257d8a_1
@@ -149,8 +149,8 @@ requirements:
     - libexpat =2.11.0 =hd2095e1_0
     - libffi =3.4.6 =h2dba641_1
     - libflac =1.5.0 =h83007cd_2
-    - libfreetype =2.15.0 =ha770c72_0
-    - libfreetype6 =2.15.0 =h5e6c136_0
+    - libfreetype =2.15.0 =hfc2019e_1
+    - libfreetype6 =2.15.0 =h287fe76_1
     - libgcc =16.2.0 =ha9f2e26_8
     - libgcc-ng =16.2.0 =h69a702a_8
     - libgcrypt =1.12.5 =ha770c72_0
@@ -225,7 +225,7 @@ requirements:
     - openjpeg =2.5.0 =h7d73246_1
     - openssl =3.1.8 =h7b32b05_0
     - packaging =23.2 =pyhd8ed1ab_0
-    - pandoc =3.14 =ha770c72_1
+    - pandoc =3.15 =ha770c72_0
     - pandocfilters =1.5.0 =pyhd8ed1ab_0
     - parso =0.8.4 =pyhd8ed1ab_0
     - pathspec =0.12.1 =pyhd8ed1ab_0

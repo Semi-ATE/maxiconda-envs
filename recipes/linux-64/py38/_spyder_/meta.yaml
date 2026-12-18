@@ -72,7 +72,7 @@ requirements:
     - cpython =3.8.20 =py38hd8ed1ab_2
     - cryptography =43.0.0 =py38hf793753_0
     - cycler =0.12.1 =pyhd8ed1ab_0
-    - cyrus-sasl =2.1.28 =hd9c7081_0
+    - cyrus-sasl =2.1.28 =h33492a9_2
     - dbus =1.16.2 =he8c428d_2
     - debugpy =1.8.5 =py38h6d02427_0
     - decorator =5.1.1 =pyhd8ed1ab_0
@@ -87,12 +87,12 @@ requirements:
     - font-ttf-dejavu-sans-mono =2.37 =hab24e00_0
     - font-ttf-inconsolata =3.000 =h77eed37_0
     - font-ttf-source-code-pro =2.038 =h77eed37_0
-    - font-ttf-ubuntu =0.83 =h77eed37_4
+    - font-ttf-ubuntu =0.83 =hc364b38_5
     - fontconfig =2.18.4 =h4db4eae_0
-    - fonts-conda-ecosystem =1 =0
+    - fonts-conda-ecosystem =1 =hc364b38_1
     - fonts-conda-forge =1 =hc364b38_1
     - fonttools =4.53.1 =py38h2019614_0
-    - freetype =2.15.0 =ha770c72_0
+    - freetype =2.15.0 =h83a4d98_1
     - fribidi =1.0.18 =h7cc23a3_0
     - giflib =6.1.3 =hebe6cf0_2
     - glib =2.90.2 =hdecbc42_0
@@ -133,7 +133,7 @@ requirements:
     - keyring =25.5.0 =pyha804496_0
     - keyutils =1.6.3 =h7cc23a3_1
     - kiwisolver =1.4.5 =py38h7f3f72f_1
-    - krb5 =1.21.3 =h659f571_0
+    - krb5 =1.22.3 =hcdfc7bb_1
     - lame =4.0 =h8e310b3_2
     - lazy-object-proxy =1.10.0 =py38h01eb140_0
     - lcms2 =2.20 =h9073bf1_0
@@ -145,10 +145,10 @@ requirements:
     - libbrotlienc =1.2.1 =h018ffa1_1
     - libcap =2.78 =h084b8d7_1
     - libcblas =3.9.0 =20_linux64_openblas
-    - libclang-cpp21.1 =21.1.8 =default_h6209e06_8
+    - libclang-cpp22.1 =22.1.8 =default_h0acdd01_11
     - libclang-cpp23.1 =23.1.6 =default_h0acdd01_0
     - libclang13 =23.1.6 =default_hfbdf21f_0
-    - libcups =2.3.3 =hb8b1518_5
+    - libcups =2.3.3 =h7a8fb5f_6
     - libdeflate =1.26 =h351257e_0
     - libdrm =2.4.134 =h7cc23a3_0
     - libedit =3.1.20260512 =pl5321h373387f_0
@@ -157,8 +157,8 @@ requirements:
     - libexpat =2.11.0 =hd2095e1_0
     - libffi =3.7.0 =h81df57d_1
     - libflac =1.5.0 =h83007cd_2
-    - libfreetype =2.15.0 =ha770c72_0
-    - libfreetype6 =2.15.0 =h5e6c136_0
+    - libfreetype =2.15.0 =hfc2019e_1
+    - libfreetype6 =2.15.0 =h287fe76_1
     - libgcc =16.2.0 =ha9f2e26_8
     - libgcc-ng =16.2.0 =h69a702a_8
     - libgfortran =16.2.0 =h69a702a_8
@@ -174,7 +174,7 @@ requirements:
     - libiconv =1.18 =h0cb94f2_3
     - libjpeg-turbo =3.2.1 =h7cc23a3_0
     - liblapack =3.9.0 =20_linux64_openblas
-    - libllvm21 =21.1.8 =h474f4eb_1
+    - libllvm22 =22.1.8 =h474f4eb_3
     - libllvm23 =23.1.6 =h474f4eb_0
     - liblzma =5.8.5 =h7cc23a3_0
     - liblzma-devel =5.8.5 =h7cc23a3_0
@@ -187,7 +187,7 @@ requirements:
     - libpango-devel =1.58.2 =h317d9d0_3
     - libpciaccess =0.19 =hb03c661_1
     - libpng =1.6.59 =h922cc85_0
-    - libpq =18.2 =hb80d175_0
+    - libpq =18.7 =h3883810_2
     - libsndfile =1.2.2 =ha73b389_5
     - libsodium =1.0.18 =h36c2ea0_1
     - libspatialindex =2.0.0 =he02047a_0
@@ -232,10 +232,10 @@ requirements:
     - nss =3.118 =h445c969_0
     - numpydoc =1.7.0 =pyhd8ed1ab_3
     - openjpeg =2.5.4 =heb1ab33_2
-    - openldap =2.6.10 =he970967_0
+    - openldap =2.7.2 =hbc21106_1
     - openssl =3.6.5 =h781a0a9_0
     - packaging =26.2 =pyhc364b38_0
-    - pandoc =3.14 =ha770c72_1
+    - pandoc =3.15 =ha770c72_0
     - pandocfilters =1.5.0 =pyhd8ed1ab_0
     - pango =1.58.2 =h2f58602_3
     - parso =0.8.4 =pyhd8ed1ab_0
@@ -285,7 +285,7 @@ requirements:
     - pyzmq =26.2.0 =py38h6c80b9a_0
     - qdarkstyle =3.1 =pyhd8ed1ab_0
     - qstylizer =0.2.3 =pyhd8ed1ab_0
-    - qt-main =5.15.15 =hc240232_7
+    - qt-main =5.15.15 =h0c412b5_8
     - qt-webengine =5.15.15 =h5dcc908_4
     - qtawesome =1.3.1 =pyh9208f05_0
     - qtconsole =5.4.4 =pyhd8ed1ab_0
@@ -365,7 +365,7 @@ requirements:
     - xz-tools =5.8.5 =h7cc23a3_0
     - yaml =0.2.7 =hebe6cf0_0
     - yapf =0.40.1 =pyhd8ed1ab_0
-    - zeromq =4.3.5 =h75354e8_4
+    - zeromq =4.3.5 =h59595ed_1
     - zipp =3.21.0 =pyhd8ed1ab_0
     - zstandard =0.19.0 =py38h0a891b7_0
     - zstd =1.5.7 =hb78ec9c_7
