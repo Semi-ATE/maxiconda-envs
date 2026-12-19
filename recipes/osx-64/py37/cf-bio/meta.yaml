@@ -59,15 +59,15 @@ requirements:
     - debugpy =1.6.3 =py37hf6dfe07_0
     - decorator =5.1.1 =pyhd8ed1ab_0
     - entrypoints =0.4 =pyhd8ed1ab_0
-    - font-ttf-dejavu-sans-mono =2.37 =hab24e00_0
-    - font-ttf-inconsolata =3.000 =h77eed37_0
-    - font-ttf-source-code-pro =2.038 =h77eed37_0
+    - font-ttf-dejavu-sans-mono =2.37 =hc364b38_1
+    - font-ttf-inconsolata =3.000 =hc364b38_1
+    - font-ttf-source-code-pro =2.038 =hc364b38_1
     - font-ttf-ubuntu =0.83 =hc364b38_5
     - fontconfig =2.18.3 =h7f3b9c9_1
     - fonts-conda-ecosystem =1 =hc364b38_1
     - fonts-conda-forge =1 =hc364b38_1
     - fonttools =4.38.0 =py37h8052db5_0
-    - freetype =2.15.0 =h0239fbc_1
+    - freetype =2.15.0 =h054bf9c_2
     - gettext =0.25.1 =h98e67c8_2
     - gettext-tools =0.25.1 =h98e67c8_2
     - glew =2.1.0 =h046ec9c_2
@@ -111,8 +111,8 @@ requirements:
     - libev =4.33 =ha3d0635_3
     - libexpat =2.11.0 =h3332baf_0
     - libffi =3.4.6 =h281671d_1
-    - libfreetype =2.15.0 =h9b258c2_1
-    - libfreetype6 =2.15.0 =h1c59d29_1
+    - libfreetype =2.15.0 =h9b258c2_2
+    - libfreetype6 =2.15.0 =h7638e2d_2
     - libgcc =16.2.0 =h13771c8_8
     - libgettextpo =0.25.1 =h98e67c8_2
     - libgettextpo-devel =0.25.1 =h98e67c8_2

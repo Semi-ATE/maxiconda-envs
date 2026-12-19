@@ -124,9 +124,9 @@ requirements:
     - executing =2.2.0 =pyhd8ed1ab_0
     - filelock =3.19.1 =pyhd8ed1ab_0
     - flask =3.1.2 =pyhd8ed1ab_0
-    - font-ttf-dejavu-sans-mono =2.37 =hab24e00_0
-    - font-ttf-inconsolata =3.000 =h77eed37_0
-    - font-ttf-source-code-pro =2.038 =h77eed37_0
+    - font-ttf-dejavu-sans-mono =2.37 =hc364b38_1
+    - font-ttf-inconsolata =3.000 =hc364b38_1
+    - font-ttf-source-code-pro =2.038 =hc364b38_1
     - font-ttf-ubuntu =0.83 =hc364b38_5
     - fontconfig =2.18.3 =h7f3b9c9_1
     - fonts-conda-ecosystem =1 =hc364b38_1
@@ -231,7 +231,7 @@ requirements:
     - libiconv =1.18 =h4ae439b_3
     - libintl =0.25.1 =h98e67c8_2
     - libintl-devel =0.25.1 =h98e67c8_2
-    - libjpeg-turbo =3.2.1 =hd115831_0
+    - libjpeg-turbo =3.2.2 =h5a9b756_1
     - liblapack =3.9.0 =20_osx64_mkl
     - liblightgbm =4.6.0 =cpu_hdc23789_3
     - libllvm14 =14.0.6 =hc8e404f_4

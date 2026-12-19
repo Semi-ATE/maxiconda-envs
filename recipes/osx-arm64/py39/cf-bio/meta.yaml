@@ -63,15 +63,15 @@ requirements:
     - exceptiongroup =1.3.0 =pyhd8ed1ab_0
     - executing =2.2.0 =pyhd8ed1ab_0
     - fasteners =0.20 =pyhd8ed1ab_0
-    - font-ttf-dejavu-sans-mono =2.37 =hab24e00_0
-    - font-ttf-inconsolata =3.000 =h77eed37_0
-    - font-ttf-source-code-pro =2.038 =h77eed37_0
+    - font-ttf-dejavu-sans-mono =2.37 =hc364b38_1
+    - font-ttf-inconsolata =3.000 =hc364b38_1
+    - font-ttf-source-code-pro =2.038 =hc364b38_1
     - font-ttf-ubuntu =0.83 =hc364b38_5
     - fontconfig =2.18.3 =h81aa574_1
     - fonts-conda-ecosystem =1 =hc364b38_1
     - fonts-conda-forge =1 =hc364b38_1
     - fonttools =4.59.1 =py39hb270ea8_0
-    - freetype =2.15.0 =hada4c1b_1
+    - freetype =2.15.0 =h4bfaf29_2
     - freetype-py =2.3.0 =pyhd8ed1ab_0
     - glew =2.1.0 =h9f76cd9_2
     - glib =2.90.0 =h37000cc_0
@@ -116,8 +116,8 @@ requirements:
     - libev =4.33 =h1a92334_3
     - libexpat =2.11.0 =h367fcd6_0
     - libffi =3.7.0 =h47dc5ef_1
-    - libfreetype =2.15.0 =h5ce3bf5_1
-    - libfreetype6 =2.15.0 =h28dbd38_1
+    - libfreetype =2.15.0 =h5ce3bf5_2
+    - libfreetype6 =2.15.0 =h7b907f4_2
     - libgcc =16.2.0 =h3cf6597_8
     - libgfortran =16.2.0 =h07b0088_8
     - libgfortran5 =16.2.0 =hdb7a957_8
@@ -125,7 +125,7 @@ requirements:
     - libiconv =1.18 =he4c29f2_3
     - libintl =0.25.1 =hae62183_2
     - libintl-devel =0.25.1 =hae62183_2
-    - libjpeg-turbo =3.2.1 =hb001647_0
+    - libjpeg-turbo =3.2.2 =h4c53d1a_1
     - liblapack =3.11.0 =12_hd9741b5_openblas
     - libllvm17 =17.0.6 =hc4b4ae8_3
     - libllvm21 =21.1.0 =h846d351_0

@@ -28,7 +28,7 @@ requirements:
     - aiohttp =3.14.5 =py312h8b7ec3f_1
     - aiomqtt =2.5.1 =pyhcf101f3_0
     - beautifulsoup4 =4.15.0 =pyha770c72_0
-    - bitarray =3.12.5 =py312h1b36aeb_0
+    - bitarray =3.13.0 =py312h1b36aeb_0
     - cython =3.3.2 =py312h03570ca_0
     - grayskull =3.2.0 =pyhc364b38_0
     - hypothesis =6.177.1 =py311hf77984d_0
@@ -129,16 +129,16 @@ requirements:
     - exceptiongroup =1.3.2 =pyh5ded981_0
     - executing =2.3.0 =pyhd8ed1ab_0
     - fmt =12.1.0 =h76c4fd7_1
-    - font-ttf-dejavu-sans-mono =2.37 =hab24e00_0
-    - font-ttf-inconsolata =3.000 =h77eed37_0
-    - font-ttf-source-code-pro =2.038 =h77eed37_0
+    - font-ttf-dejavu-sans-mono =2.37 =hc364b38_1
+    - font-ttf-inconsolata =3.000 =hc364b38_1
+    - font-ttf-source-code-pro =2.038 =hc364b38_1
     - font-ttf-ubuntu =0.83 =hc364b38_5
     - fontconfig =2.18.4 =h4db4eae_0
     - fonts-conda-ecosystem =1 =hc364b38_1
     - fonts-conda-forge =1 =hc364b38_1
     - fonttools =4.69.1 =py312h8b7ec3f_1
     - fqdn =1.6.0 =pyh5ded981_0
-    - freetype =2.15.0 =h83a4d98_1
+    - freetype =2.15.0 =h7804f48_2
     - fribidi =1.0.18 =h7cc23a3_0
     - frozendict =2.5.1 =pyhb5810a6_0
     - frozenlist =1.8.0 =py312hd8b35f9_1
@@ -147,8 +147,8 @@ requirements:
     - gfortran_impl_linux-64 =16.2.0 =hf930d89_8
     - gitdb =4.0.12 =pyhd8ed1ab_0
     - gitpython =3.2.1 =pyh5ded981_0
-    - glib =2.90.2 =hdecbc42_0
-    - glib-tools =2.90.2 =hd6da7f6_0
+    - glib =2.90.3 =hc643e66_0
+    - glib-tools =2.90.3 =h7f301a7_0
     - gmp =6.3.0 =hfd2156b_3
     - gmpy2 =2.3.2 =py312h04c1168_2
     - graphite2 =1.3.15 =h54a6638_1
@@ -178,7 +178,7 @@ requirements:
     - jupyter_client =8.10.0 =pyhcf101f3_0
     - jupyter_core =5.9.1 =pyhc90fa1f_0
     - jupyter_events =0.12.1 =pyhcf101f3_0
-    - jupyter_server =2.21.2 =pyh5ded981_0
+    - jupyter_server =2.21.3 =pyh5ded981_0
     - jupyter_server_terminals =0.5.4 =pyhcf101f3_0
     - jupyterlab =4.7.0 =pyhd8ed1ab_0
     - jupyterlab_pygments =0.3.0 =pyhd8ed1ab_2
@@ -214,22 +214,22 @@ requirements:
     - libexpat =2.11.0 =hd2095e1_0
     - libffi =3.7.0 =h81df57d_1
     - libflac =1.5.0 =h83007cd_2
-    - libfreetype =2.15.0 =hfc2019e_1
-    - libfreetype6 =2.15.0 =h287fe76_1
+    - libfreetype =2.15.0 =hfc2019e_2
+    - libfreetype6 =2.15.0 =h2c64f3f_2
     - libgcc =16.2.0 =ha9f2e26_8
     - libgcc-devel_linux-64 =16.2.0 =he3ce08f_108
     - libgfortran =16.2.0 =h69a702a_8
     - libgfortran5 =16.2.0 =h6b99dfc_8
     - libgl =1.7.1 =ha4b6fd6_0
     - libgl-devel =1.7.1 =ha4b6fd6_0
-    - libglib =2.90.2 =hb382ddc_0
+    - libglib =2.90.3 =hb382ddc_0
     - libglvnd =1.7.1 =ha4b6fd6_0
     - libglx =1.7.1 =ha4b6fd6_0
     - libglx-devel =1.7.1 =ha4b6fd6_0
     - libgomp =16.2.0 =he0feb66_8
     - libharfbuzz =15.2.0 =h3ca84f1_1
     - libiconv =1.18 =h0cb94f2_3
-    - libjpeg-turbo =3.2.1 =h7cc23a3_0
+    - libjpeg-turbo =3.2.2 =hebe6cf0_1
     - liblapack =3.11.0 =12_h47877c9_openblas
     - libllvm23 =23.1.7 =h1f54d52_0
     - liblzma =5.8.5 =h7cc23a3_0
@@ -259,7 +259,7 @@ requirements:
     - libssh2 =1.11.1 =h1814cea_3
     - libstdcxx =16.2.0 =h934c35e_8
     - libstdcxx-devel_linux-64 =16.2.0 =h86e191b_108
-    - libsystemd0 =262.2 =h26e0ef7_2
+    - libsystemd0 =263 =h26e0ef7_0
     - libtiff =4.7.2 =h57b6509_4
     - libuuid =2.42.4 =hcfc3c73_1
     - libuv =1.52.1 =h280c20c_1
@@ -313,7 +313,7 @@ requirements:
     - pip =26.3.1 =pyh8b19718_0
     - pixman =0.46.4 =h54a6638_3
     - pkginfo =2.0 =pyh5ded981_0
-    - platformdirs =4.15.1 =pyh5ded981_0
+    - platformdirs =4.16.0 =pyh5ded981_0
     - pluggy =1.7.0 =pyh5ded981_0
     - ply =3.11 =pyhd8ed1ab_3
     - progressbar2 =4.7.1 =pyhd8ed1ab_0
@@ -401,7 +401,7 @@ requirements:
     - r-gargle =1.7.0 =r45h9cad52b_1
     - r-generics =0.1.4 =r45hacb3a79_2
     - r-ggplot2 =4.0.5 =r45h9cad52b_1
-    - r-gistr =0.9.0 =r45hc72bb7e_4
+    - r-gistr =0.9.0 =r45hacb3a79_5
     - r-glmnet =5.0 =r45h73d7ae3_1
     - r-globals =0.21.0 =r45hacb3a79_0
     - r-glue =1.8.1 =r45hddc5280_1
@@ -471,7 +471,7 @@ requirements:
     - r-purrr =1.2.2 =r45hddc5280_1
     - r-quantmod =0.4.29 =r45hacb3a79_1
     - r-r6 =2.6.1 =r45hacb3a79_2
-    - r-ragg =1.5.2 =r45h9f1dc4d_0
+    - r-ragg =1.6.0 =r45hd3c1f70_0
     - r-randomforest =4.7_1.2 =r45h82cbdf1_2
     - r-rappdirs =0.3.4 =r45hddc5280_1
     - r-rbokeh =0.5.2 =r45hc72bb7e_5
@@ -479,7 +479,7 @@ requirements:
     - r-rcpp =1.1.2 =r45hfa9885e_1
     - r-rcppeigen =0.5.0.1_1 =r45h1fcd065_1
     - r-readr =2.2.0 =r45hfa9885e_1
-    - r-readxl =1.6.0 =r45h305bd6a_0
+    - r-readxl =1.6.0 =r45h305bd6a_1
     - r-recipes =1.4.0 =r45hacb3a79_1
     - r-recommended =4.5 =r45hd8ed1ab_1008
     - r-rematch =2.0.0 =r45hacb3a79_3
@@ -511,7 +511,7 @@ requirements:
     - r-tibble =3.3.1 =r45hddc5280_1
     - r-tidyr =1.3.2 =r45hfa9885e_1
     - r-tidyselect =1.2.1 =r45hacb3a79_3
-    - r-tidyverse =2.0.0 =r45h785f33e_3
+    - r-tidyverse =2.0.0 =r45h9cad52b_4
     - r-timechange =0.4.0 =r45hfa9885e_1
     - r-timedate =4052.112 =r45hacb3a79_1
     - r-tinytex =0.60 =r45hacb3a79_1
@@ -531,7 +531,7 @@ requirements:
     - r-xts =0.14.3 =r45hddc5280_1
     - r-yaml =2.3.12 =r45hddc5280_1
     - r-zoo =1.9_0 =r45hddc5280_1
-    - rapidfuzz =3.14.7 =py312h80505a6_1
+    - rapidfuzz =4.0.0 =py312h80505a6_0
     - readline =8.3 =h45f7bd0_2
     - referencing =0.37.0 =pyhcf101f3_0
     - reproc =14.2.8.post0 =hee9eb32_0
@@ -566,7 +566,7 @@ requirements:
     - tornado =6.6.2 =py312h1b36aeb_0
     - traitlets =5.16.1 =pyhcf101f3_0
     - truststore =0.10.5 =pyh5ded981_0
-    - turbohtml =1.17.3 =py312h1b36aeb_0
+    - turbohtml =1.17.4 =py312h1b36aeb_0
     - typing-extensions =4.16.0 =h69aa097_0
     - typing-inspection =0.4.5 =pyh5ded981_0
     - typing_extensions =4.16.0 =pyhcf101f3_0

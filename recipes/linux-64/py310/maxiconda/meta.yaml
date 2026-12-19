@@ -116,16 +116,16 @@ requirements:
     - et_xmlfile =2.0.0 =pyhd8ed1ab_1
     - exceptiongroup =1.3.1 =pyhd8ed1ab_0
     - executing =2.2.1 =pyhd8ed1ab_0
-    - font-ttf-dejavu-sans-mono =2.37 =hab24e00_0
-    - font-ttf-inconsolata =3.000 =h77eed37_0
-    - font-ttf-source-code-pro =2.038 =h77eed37_0
+    - font-ttf-dejavu-sans-mono =2.37 =hc364b38_1
+    - font-ttf-inconsolata =3.000 =hc364b38_1
+    - font-ttf-source-code-pro =2.038 =hc364b38_1
     - font-ttf-ubuntu =0.83 =hc364b38_5
     - fontconfig =2.18.4 =h4db4eae_0
     - fonts-conda-ecosystem =1 =hc364b38_1
     - fonts-conda-forge =1 =hc364b38_1
     - fonttools =4.63.0 =py310h3406613_0
     - fqdn =1.5.1 =pyhd8ed1ab_1
-    - freetype =2.15.0 =h83a4d98_1
+    - freetype =2.13.3 =h48d6fc4_0
     - fribidi =1.0.18 =h7cc23a3_0
     - frozenlist =1.8.0 =py310h9548a50_0
     - gcc_impl_linux-64 =16.2.0 =hf10c6be_8
@@ -201,7 +201,7 @@ requirements:
     - libexpat =2.11.0 =hd2095e1_0
     - libffi =3.7.0 =h81df57d_1
     - libflac =1.5.0 =h83007cd_2
-    - libfreetype =2.15.0 =hfc2019e_1
+    - libfreetype =2.15.0 =hfc2019e_2
     - libfreetype6 =2.15.0 =h287fe76_1
     - libgcc =16.2.0 =ha9f2e26_8
     - libgcc-devel_linux-64 =16.2.0 =he3ce08f_108
@@ -218,7 +218,7 @@ requirements:
     - libharfbuzz =15.0.0 =h23af247_0
     - libharfbuzz-devel =15.0.0 =h23af247_0
     - libiconv =1.18 =h0cb94f2_3
-    - libjpeg-turbo =3.2.1 =h7cc23a3_0
+    - libjpeg-turbo =3.2.2 =hebe6cf0_1
     - liblapack =3.11.0 =12_h47877c9_openblas
     - libllvm22 =22.1.8 =h474f4eb_3
     - libllvm23 =23.1.6 =h474f4eb_0
@@ -243,7 +243,7 @@ requirements:
     - libssh2 =1.11.1 =h1814cea_3
     - libstdcxx =16.2.0 =h934c35e_8
     - libstdcxx-devel_linux-64 =16.2.0 =h86e191b_108
-    - libsystemd0 =262.2 =h26e0ef7_2
+    - libsystemd0 =263 =h26e0ef7_0
     - libtiff =4.7.2 =h6d37cbf_2
     - libuuid =2.42.4 =hcfc3c73_1
     - libuv =1.52.1 =h280c20c_1
@@ -377,7 +377,7 @@ requirements:
     - r-gargle =1.7.0 =r45h9cad52b_1
     - r-generics =0.1.4 =r45hacb3a79_2
     - r-ggplot2 =4.0.5 =r45h9cad52b_1
-    - r-gistr =0.9.0 =r45hc72bb7e_4
+    - r-gistr =0.9.0 =r45hacb3a79_5
     - r-glmnet =5.0 =r45h73d7ae3_1
     - r-globals =0.21.0 =r45hacb3a79_0
     - r-glue =1.8.1 =r45hddc5280_1
@@ -447,7 +447,7 @@ requirements:
     - r-purrr =1.2.2 =r45hddc5280_1
     - r-quantmod =0.4.29 =r45hacb3a79_1
     - r-r6 =2.6.1 =r45hacb3a79_2
-    - r-ragg =1.5.2 =r45h9f1dc4d_0
+    - r-ragg =1.6.0 =r45hd3c1f70_0
     - r-randomforest =4.7_1.2 =r45h82cbdf1_2
     - r-rappdirs =0.3.4 =r45hddc5280_1
     - r-rbokeh =0.5.2 =r45hc72bb7e_5
@@ -455,7 +455,7 @@ requirements:
     - r-rcpp =1.1.2 =r45hfa9885e_1
     - r-rcppeigen =0.5.0.1_1 =r45h1fcd065_1
     - r-readr =2.2.0 =r45hfa9885e_1
-    - r-readxl =1.6.0 =r45h305bd6a_0
+    - r-readxl =1.6.0 =r45h305bd6a_1
     - r-recipes =1.4.0 =r45hacb3a79_1
     - r-recommended =4.5 =r45hd8ed1ab_1008
     - r-rematch =2.0.0 =r45hacb3a79_3
@@ -487,7 +487,7 @@ requirements:
     - r-tibble =3.3.1 =r45hddc5280_1
     - r-tidyr =1.3.2 =r45hfa9885e_1
     - r-tidyselect =1.2.1 =r45hacb3a79_3
-    - r-tidyverse =2.0.0 =r45h785f33e_3
+    - r-tidyverse =2.0.0 =r45h9cad52b_4
     - r-timechange =0.4.0 =r45hfa9885e_1
     - r-timedate =4052.112 =r45hacb3a79_1
     - r-tinytex =0.60 =r45hacb3a79_1
