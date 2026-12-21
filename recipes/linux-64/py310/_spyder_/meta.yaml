@@ -79,7 +79,7 @@ requirements:
     - cpython =3.10.22 =py310hd8ed1ab_0
     - cryptography =50.0.0 =py310h20b05aa_1
     - cycler =0.12.1 =pyhcf101f3_2
-    - cyrus-sasl =2.1.28 =h33492a9_2
+    - cyrus-sasl =2.1.28 =h932d562_3
     - dbus =1.16.2 =he8c428d_2
     - debugpy =1.8.21 =py310h2dc56eb_1
     - decorator =5.3.1 =pyhd8ed1ab_0
@@ -141,9 +141,9 @@ requirements:
     - jupyter_core =5.9.1 =pyhc90fa1f_0
     - jupyterlab_pygments =0.3.0 =pyhd8ed1ab_2
     - keyring =25.7.0 =pyha804496_0
-    - keyutils =1.6.3 =h7cc23a3_1
+    - keyutils =1.6.3 =hebe6cf0_2
     - kiwisolver =1.5.1 =py310he417ec5_0
-    - krb5 =1.22.5 =hcdfc7bb_0
+    - krb5 =1.22.5 =h60a1d8a_1
     - lame =4.0 =h8e310b3_2
     - lcms2 =2.20 =h9073bf1_0
     - ld_impl_linux-64 =2.46.1 =default_hbd61a6d_103
@@ -213,7 +213,7 @@ requirements:
     - libwebp =1.6.0 =hb3daedd_2
     - libwebp-base =1.6.0 =hd42ef1d_1
     - libxcb =1.17.0 =hb83e432_3
-    - libxcrypt =4.4.38 =h280c20c_0
+    - libxcrypt =4.5.2 =hebe6cf0_0
     - libxkbcommon =1.13.3 =h59c2f34_0
     - libxml2 =2.15.4 =h7df9aa5_1
     - libxml2-16 =2.15.4 =hf3af7cc_1
@@ -379,7 +379,7 @@ requirements:
     - xorg-libxau =1.0.12 =h7cc23a3_2
     - xorg-libxcomposite =0.4.7 =h7cc23a3_1
     - xorg-libxcursor =1.2.3 =h7cc23a3_1
-    - xorg-libxdamage =1.1.6 =h7cc23a3_1
+    - xorg-libxdamage =1.1.7 =h7cc23a3_0
     - xorg-libxdmcp =1.1.5 =h7cc23a3_2
     - xorg-libxext =1.3.7 =h7cc23a3_1
     - xorg-libxfixes =6.0.2 =h7cc23a3_1

@@ -30,7 +30,7 @@ requirements:
     - beautifulsoup4 =4.15.0 =pyha770c72_0
     - cython =3.3.2 =py311hb3be322_0
     - grayskull =3.2.0 =pyhc364b38_0
-    - hypothesis =6.177.1 =py311h10e65d4_0
+    - hypothesis =6.177.1 =py311h10e65d4_1
     - ipython =9.19.1 =pyh53cf698_0
     - jinja2 =3.1.6 =pyhcf101f3_1
     - matplotlib =3.11.2 =py311ha1ab1f8_2
@@ -49,7 +49,7 @@ requirements:
     - qtawesome =1.4.2 =pyh9208f05_0
     - r-base =4.5.3 =h64b4e6d_9
     - r-essentials =4.5 =r45hd8ed1ab_2006
-    - regex =2026.12.10 =py311h2349eac_0
+    - regex =2026.12.19 =py311h2349eac_0
     - requests =2.34.2 =pyhcf101f3_0
     - rust =1.100.1 =hdba5ebf_1
     - scipy =1.17.1 =py311h9a58382_1
@@ -129,7 +129,7 @@ requirements:
     - cpython =3.11.18 =py311hd8ed1ab_0
     - curl =8.24.0 =h48bb406_0
     - cycler =0.12.1 =pyhcf101f3_2
-    - cyrus-sasl =2.1.28 =hb2a9533_2
+    - cyrus-sasl =2.1.28 =hf6be805_3
     - debugpy =1.8.22 =py311hdc554d9_1
     - defusedxml =0.7.1 =pyhd8ed1ab_0
     - distro =1.9.0 =pyhd8ed1ab_1
@@ -191,7 +191,7 @@ requirements:
     - jupyterlab_pygments =0.3.0 =pyhd8ed1ab_2
     - jupyterlab_server =2.29.0 =pyh5ded981_0
     - kiwisolver =1.5.1 =py311ha0b743d_5
-    - krb5 =1.22.5 =hb6bde72_0
+    - krb5 =1.22.5 =h1ffefc8_1
     - lark =1.3.1 =pyhd8ed1ab_0
     - lazy-importer =0.1.0 =pyh5ded981_0
     - lcms2 =2.20 =hce41798_0
@@ -540,7 +540,7 @@ requirements:
     - setuptools =84.2.1 =pyhe730653_0
     - sigtool-codesign =0.1.3 =hb3d1bb1_2
     - simdjson =5.3.0 =he80e296_0
-    - sip =6.17.3 =py311he1ec57b_1
+    - sip =6.17.4 =py311he1ec57b_0
     - six =1.17.0 =pyhe01879c_1
     - smmap =5.0.3 =pyhcf101f3_1
     - sortedcontainers =2.4.0 =pyhd8ed1ab_1

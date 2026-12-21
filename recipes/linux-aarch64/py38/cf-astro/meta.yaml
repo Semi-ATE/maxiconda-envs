@@ -38,7 +38,7 @@ requirements:
     - cairo =1.18.6 =h3a60bb3_3
     - cloudpickle =3.1.0 =pyhd8ed1ab_1
     - comm =0.2.2 =pyhd8ed1ab_0
-    - cyrus-sasl =2.1.28 =h0a7a9b6_2
+    - cyrus-sasl =2.1.28 =h3d51247_3
     - dbus =1.16.2 =h5208175_2
     - debugpy =1.8.5 =py38h8529334_0
     - decorator =5.1.1 =pyhd8ed1ab_0
@@ -63,8 +63,8 @@ requirements:
     - jedi =0.19.1 =pyhd8ed1ab_0
     - jupyter_client =8.6.3 =pyhd8ed1ab_0
     - jupyter_core =5.8.1 =pyh31011fe_0
-    - keyutils =1.6.3 =h5bc82ec_1
-    - krb5 =1.22.5 =h21943a6_0
+    - keyutils =1.6.3 =h29ee22c_2
+    - krb5 =1.22.5 =h15aea5c_1
     - lame =4.0 =h060b6c9_2
     - ld_impl_linux-aarch64 =2.46.1 =bootstrap_h5389653_3
     - libbrotlicommon =1.2.1 =h384ecca_1
@@ -112,7 +112,7 @@ requirements:
     - libuuid =2.42.4 =hd6fdeab_1
     - libvorbis =1.3.7 =h2f78004_3
     - libxcb =1.17.0 =h3f04742_3
-    - libxcrypt =4.4.38 =h80f16a2_0
+    - libxcrypt =4.5.2 =h29ee22c_0
     - libxkbcommon =1.13.3 =hf473b4f_0
     - libxml2 =2.15.4 =h5963a33_2
     - libxml2-16 =2.15.4 =h1184b48_2
@@ -172,7 +172,7 @@ requirements:
     - xorg-libsm =1.2.6 =hf23e593_1
     - xorg-libx11 =1.8.14 =h3f04742_0
     - xorg-libxau =1.0.12 =h5bc82ec_2
-    - xorg-libxdamage =1.1.6 =h5bc82ec_1
+    - xorg-libxdamage =1.1.7 =h5bc82ec_0
     - xorg-libxdmcp =1.1.5 =h5bc82ec_2
     - xorg-libxext =1.3.7 =h5bc82ec_1
     - xorg-libxfixes =6.0.2 =h5bc82ec_1
